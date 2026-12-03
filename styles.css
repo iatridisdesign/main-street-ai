@@ -276,3 +276,17 @@ input[type="range"] { width: 100%; accent-color: var(--accent); }
 .lang-switch a:hover { color: var(--accent); }
 .lang-switch a[aria-current="page"] { background: var(--accent); color: #fff; }
 .lang-switch a:focus-visible { outline: 3px solid var(--warm); outline-offset: 2px; }
+
+/* Keep the longer brand name on one line on phones */
+.brand { white-space: nowrap; }
+@media (max-width: 760px) {
+  .nav { gap: 8px; }
+  .brand { font-size: 1.02rem; gap: .45em; }
+  .brand-mark { width: 28px; height: 28px; border-radius: 8px; font-size: .9rem; }
+  .lang-switch a { padding: .25em .55em; font-size: .8rem; }
+  .nav-toggle { padding: .35em .65em; font-size: .88rem; }
+}
+@media (max-width: 360px) {
+  .brand { font-size: .92rem; }
+  .brand-mark { display: none; }
+}

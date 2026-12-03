@@ -1,4 +1,4 @@
-# Main Street AI
+# Dude, It's Just AI
 
 Static bilingual website (English + Spanish) for an AI call-answering and follow-up service for small home-service businesses.
 

@@ -89,7 +89,7 @@ PAGES = [
     "calls": 50, "missed": 20, "book": 25, "job": 450, "recover": 50,
     "en": {
       "slug": "hvac", "short": "HVAC", "in_text": "HVAC",
-      "title": "AI Answering Service for HVAC Companies | Main Street AI",
+      "title": "AI Answering Service for HVAC Companies | Dude, It's Just AI",
       "desc": "AI answering service for HVAC companies. No-heat and no-AC calls answered 24/7, missed calls texted back in a minute, service calls booked for you.",
       "og_title": "AI answering for HVAC companies: never miss a no-heat call",
       "eyebrow": "For heating & air conditioning companies",
@@ -127,7 +127,7 @@ PAGES = [
     },
     "es": {
       "slug": "hvac", "short": "HVAC", "in_text": "HVAC",
-      "title": "Recepcionista con IA para empresas de HVAC | Main Street AI",
+      "title": "Recepcionista con IA para empresas de HVAC | Dude, It's Just AI",
       "desc": "Recepcionista con IA para empresas de HVAC. Llamadas sin calefacción o sin aire contestadas 24/7, respuesta por texto en un minuto y servicios agendados.",
       "og_title": "Recepcionista con IA para HVAC: no pierda ni una llamada de emergencia",
       "eyebrow": "Para empresas de calefacción y aire acondicionado",
@@ -168,7 +168,7 @@ PAGES = [
     "calls": 35, "missed": 20, "book": 25, "job": 350, "recover": 50,
     "en": {
       "slug": "plumbing", "short": "Plumbing", "in_text": "plumbing",
-      "title": "AI Answering Service for Plumbers | Main Street AI",
+      "title": "AI Answering Service for Plumbers | Dude, It's Just AI",
       "desc": "AI answering service for plumbers. Emergency calls answered 24/7, missed calls texted back in a minute, jobs booked while you're under the sink.",
       "og_title": "AI answering for plumbers: catch every emergency call",
       "eyebrow": "For plumbing companies & owner-operators",
@@ -206,7 +206,7 @@ PAGES = [
     },
     "es": {
       "slug": "plomeria", "short": "Plomería", "in_text": "plomería",
-      "title": "Recepcionista con IA para plomeros | Main Street AI",
+      "title": "Recepcionista con IA para plomeros | Dude, It's Just AI",
       "desc": "Recepcionista con IA para plomeros. Emergencias contestadas 24/7, respuesta por texto a llamadas perdidas en un minuto y trabajos agendados por usted.",
       "og_title": "Recepcionista con IA para plomeros: no pierda ni una emergencia",
       "eyebrow": "Para empresas de plomería y plomeros independientes",
@@ -247,7 +247,7 @@ PAGES = [
     "calls": 25, "missed": 25, "book": 5, "job": 6000, "recover": 50,
     "en": {
       "slug": "roofing", "short": "Roofing", "in_text": "roofing",
-      "title": "AI Answering Service for Roofers | Main Street AI",
+      "title": "AI Answering Service for Roofers | Dude, It's Just AI",
       "desc": "AI answering service for roofing companies. Storm-surge calls answered 24/7, missed calls texted back in a minute, inspections booked for you.",
       "og_title": "AI answering for roofers: catch every storm call",
       "eyebrow": "For roofing & storm restoration companies",
@@ -285,7 +285,7 @@ PAGES = [
     },
     "es": {
       "slug": "techos", "short": "Techos", "in_text": "techos",
-      "title": "Recepcionista con IA para empresas de techos | Main Street AI",
+      "title": "Recepcionista con IA para empresas de techos | Dude, It's Just AI",
       "desc": "Recepcionista con IA para empresas de techos (roofing). Llamadas de tormenta contestadas 24/7, respuesta por texto en un minuto e inspecciones agendadas.",
       "og_title": "Recepcionista con IA para techos: no pierda ni una llamada de tormenta",
       "eyebrow": "Para empresas de techos (roofing) y restauración por tormentas",
@@ -386,7 +386,7 @@ def page(p, lang):
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#235347">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Main Street AI">
+  <meta property="og:site_name" content="Dude, It's Just AI">
   <meta property="og:title" content="{e(c['og_title'])}">
   <meta property="og:description" content="{e(c['desc'])}">
   <meta property="og:url" content="{self_url}">
@@ -403,15 +403,15 @@ def page(p, lang):
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{up}styles.css">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23235347'/><path d='M8 22V10l8 7 8-7v12' stroke='%23f6f1e7' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23235347'/><path d='M11 9v14h4a7 7 0 0 0 0-14z' stroke='%23f6f1e7' stroke-width='3' fill='none' stroke-linejoin='round'/></svg>">
 </head>
 <body>
 
 <header class="site-header">
   <div class="wrap nav">
     <a href="{home}" class="brand">
-      <span class="brand-mark" aria-hidden="true">M</span>
-      <span>Main Street AI</span>
+      <span class="brand-mark" aria-hidden="true">D</span>
+      <span>Dude, It's Just AI</span>
     </a>
     <nav id="nav-links" class="nav-links">
       <a href="{home}#industries">{nav[0]}</a>
@@ -581,8 +581,8 @@ def page(p, lang):
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
-      <p><strong>Main Street AI</strong> — {u['footer']} {others}</p>
-      <p>© <span id="year"></span> Main Street AI</p>
+      <p><strong>Dude, It's Just AI</strong> — {u['footer']} {others}</p>
+      <p>© <span id="year"></span> Dude, It's Just AI</p>
     </div>
     <ol class="sources" id="sources">
 {srcs}
