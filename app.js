@@ -310,6 +310,13 @@ mIds.forEach(id => m[id].addEventListener("input", calcMoney));
 calcMoney();
 
 /* ---------- Misc ---------- */
+// Don't let the mouse wheel change a number or slider. Dropping focus
+// lets the wheel scroll the page instead; typing and the arrows still work.
+document.addEventListener("wheel", e => {
+  const t = e.target;
+  if (t.matches && t.matches('input[type="number"], input[type="range"]') && document.activeElement === t) t.blur();
+}, { passive: true });
+
 document.getElementById("year").textContent = new Date().getFullYear();
 const toggle = document.querySelector(".nav-toggle");
 const links = document.getElementById("nav-links");
