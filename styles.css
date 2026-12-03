@@ -254,3 +254,16 @@ input[type="range"] { width: 100%; accent-color: var(--accent); }
 @media (max-width: 760px) {
   .stats-grid, .plans { grid-template-columns: 1fr; gap: 20px; }
 }
+
+/* Industry landing pages */
+.breadcrumb { font-size: .9rem; color: var(--ink-soft); margin-bottom: 24px; }
+.breadcrumb a { color: var(--ink-soft); }
+.pains li h3 { margin-bottom: .4em; }
+.checklist-lg li { font-size: 1.05rem; margin-bottom: .8em; }
+.call-sample .bubble { padding: 10px 14px; border-radius: 14px; margin-bottom: 10px; font-size: .95rem; line-height: 1.45; max-width: 92%; }
+.bubble-who { display: block; font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; opacity: .7; margin-bottom: 2px; }
+.bubble-ai { background: var(--accent-soft); color: var(--accent-dark); border-bottom-left-radius: 4px; }
+.bubble-caller { background: var(--bg-alt); margin-left: auto; border-bottom-right-radius: 4px; }
+.industry-links { margin: 1.2em 0 0; font-size: 1rem; }
+.industry-links a { font-weight: 600; }
+.site-footer a { color: var(--ink-soft); }

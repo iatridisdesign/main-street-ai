@@ -1,3 +1,6 @@
+const fmt = (n, d = 0) => n.toLocaleString("en-US", { maximumFractionDigits: d, minimumFractionDigits: d });
+const num = el => Math.max(0, parseFloat(el.value) || 0);
+
 /* ---------- Industry examples ---------- */
 const INDUSTRIES = [
   {
@@ -169,6 +172,7 @@ function renderIndustry(id) {
     </article>`;
 }
 
+if (tabsEl) {
 INDUSTRIES.forEach((ind, i) => {
   const b = document.createElement("button");
   b.className = "tab";
@@ -186,6 +190,7 @@ INDUSTRIES.forEach((ind, i) => {
   tabsEl.appendChild(b);
 });
 renderIndustry(INDUSTRIES[0].id);
+}
 
 /* ---------- Time calculator ---------- */
 // pct = typical share of the task AI tools can handle
@@ -207,11 +212,13 @@ const taskList = document.getElementById("task-list");
 const presetSel = document.getElementById("task-preset");
 const peopleEl = document.getElementById("people");
 
+if (taskList) {
 TASK_PRESETS.forEach((p, i) => {
   const o = document.createElement("option");
   o.value = i; o.textContent = p.name;
   presetSel.appendChild(o);
 });
+}
 
 let rowId = 0;
 function addTask(preset) {
@@ -240,8 +247,6 @@ function addTask(preset) {
   calcTime();
 }
 
-const fmt = (n, d = 0) => n.toLocaleString("en-US", { maximumFractionDigits: d, minimumFractionDigits: d });
-const num = el => Math.max(0, parseFloat(el.value) || 0);
 
 let weeklyHoursSaved = 0;
 function calcTime() {
@@ -260,6 +265,7 @@ function calcTime() {
   document.getElementById("t-days").textContent = fmt(year / 8) + " full workdays a year";
 }
 
+if (taskList) {
 taskList.addEventListener("input", calcTime);
 peopleEl.addEventListener("input", calcTime);
 document.getElementById("add-task").addEventListener("click", () => addTask(TASK_PRESETS[presetSel.value]));
@@ -270,6 +276,7 @@ document.getElementById("send-to-money").addEventListener("click", () => {
   calcMoney();
   document.getElementById("money-calc").scrollIntoView({ behavior: "smooth" });
 });
+}
 
 /* ---------- Money calculator ---------- */
 const mIds = ["m-calls", "m-missed", "m-book", "m-job", "m-recover", "m-hours", "m-wage", "m-tools", "m-setup"];
