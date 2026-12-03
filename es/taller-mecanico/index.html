@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="es" data-alt="../../auto-repair/">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seguimiento y contestador para talleres | Dude, It&#x27;s Just AI</title>
+  <meta name="description" content="Seguimiento a cada reparación no aprobada, respuesta a “¿ya está mi carro?” y textos en inglés o español, para que su asesor pueda vender.">
+  <link rel="canonical" href="https://dudeitsjustai.com/es/taller-mecanico/">
+  <link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/auto-repair/">
+  <link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/taller-mecanico/">
+  <link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/auto-repair/">
+  <script>
+  (function () { try {
+    var h = document.documentElement, cur = h.lang.slice(0, 2), alt = h.getAttribute("data-alt"), want = null;
+    try { want = localStorage.getItem("msai-lang"); } catch (e) {}
+    if (want && want !== cur) location.replace(alt + location.hash);
+  } catch (e) {} })();
+  </script>
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#235347">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dude, It's Just AI">
+  <meta property="og:title" content="Talleres mecánicos: recupere los trabajos que el cliente dejó para después">
+  <meta property="og:description" content="Seguimiento a cada reparación no aprobada, respuesta a “¿ya está mi carro?” y textos en inglés o español, para que su asesor pueda vender.">
+  <meta property="og:url" content="https://dudeitsjustai.com/es/taller-mecanico/">
+  <meta property="og:image" content="https://dudeitsjustai.com/og-image-es.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_US">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://dudeitsjustai.com/es/taller-mecanico/#service",
+      "name": "Recepcionista con IA para negocios de taller mecánico",
+      "serviceType": "Recepcionista con IA",
+      "url": "https://dudeitsjustai.com/es/taller-mecanico/",
+      "description": "Seguimiento a cada reparación no aprobada, respuesta a “¿ya está mi carro?” y textos en inglés o español, para que su asesor pueda vender.",
+      "inLanguage": "es",
+      "provider": {
+        "@id": "https://dudeitsjustai.com/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "availableLanguage": [
+        "English",
+        "Spanish"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "price": "297",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "price": "497",
+          "priceCurrency": "USD"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "es",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Funciona con el programa de mi taller?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Trabajamos junto con Tekmetric, Shopmonkey, Mitchell 1 y otros sistemas, y muchos ya traen mensajes de texto. Si el suyo los tiene, configuramos y manejamos el seguimiento ahí. Si no, usamos nuestro propio sistema de textos y le mandamos los detalles. Lo revisamos en la llamada gratis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿No les van a molestar los textos a mis clientes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tres textos amables en tres meses, con una forma fácil de pedir que paren, es lo mismo que un buen asesor que vuelve a llamar. Quien no los quiera responde STOP y no vuelve a recibir nada."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puede decirle al cliente qué tiene su carro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Puede compartir lo que su asesor ya escribió en la orden de trabajo, en palabras sencillas y en su idioma. No diagnostica y nunca da precios. Todo lo demás pasa a su asesor."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://dudeitsjustai.com/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Talleres",
+          "item": "https://dudeitsjustai.com/es/taller-mecanico/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23235347'/><path d='M11 9v14h4a7 7 0 0 0 0-14z' stroke='%23f6f1e7' stroke-width='3' fill='none' stroke-linejoin='round'/></svg>">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a href="../" class="brand">
+      <span class="brand-mark" aria-hidden="true">D</span>
+      <span>Dude, It's Just AI</span>
+    </a>
+    <nav id="nav-links" class="nav-links">
+      <a href="../#industries">Industrias</a>
+      <a href="#money-calc">Calculadora</a>
+      <a href="#pricing">Precios</a>
+      <a href="#faq">Preguntas</a>
+      <a href="#contact" class="btn btn-small">Revisión gratis</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language / Idioma">
+      <a href="../../auto-repair/" hreflang="en" lang="en">EN</a>
+      <a href="./" hreflang="es" lang="es" aria-current="page">ES</a>
+    </div>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menú</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../">Inicio</a> <span aria-hidden="true">›</span> <span aria-current="page">Talleres</span></nav>
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Para talleres mecánicos independientes</p>
+          <h1>La mitad de sus clientes está posponiendo trabajos. Que no se olviden de usted.</h1>
+          <p class="lead">Le damos seguimiento a cada reparación no aprobada a los 30, 60 y 90 días, contestamos las llamadas de “¿ya está mi carro?” y les mandamos textos a sus clientes en inglés o en español, para que su asesor pase el día vendiendo y no en el teléfono.</p>
+          <div class="hero-actions">
+            <a href="#money-calc" class="btn">Vea cuánto le cuestan las llamadas perdidas</a>
+            <a href="#contact" class="btn btn-ghost">Pida una revisión gratis</a>
+          </div>
+        </div>
+        <aside class="hero-card call-sample" aria-label="Así suena una llamada">
+          <p class="hero-card-title">Así suena una llamada</p>
+          <div class="bubble bubble-ai"><span class="bubble-who">Asistente con IA</span>Gracias por llamar a Acme Auto Repair. Soy el asistente con IA del taller, y esta llamada puede ser grabada. ¿En qué le puedo ayudar?</div>
+          <div class="bubble bubble-caller"><span class="bubble-who">Cliente</span>Hola, dejé un Camry plateado esta mañana. ¿Ya está listo?</div>
+          <div class="bubble bubble-ai"><span class="bubble-who">Asistente con IA</span>Déjeme revisar. ¿Me da el apellido de la orden de trabajo?</div>
+          <div class="bubble bubble-caller"><span class="bubble-who">Cliente</span>López.</div>
+          <div class="bubble bubble-ai"><span class="bubble-who">Asistente con IA</span>Gracias, señora López. Está en el elevador y debe estar listo a las 4 p. m. Le mando un texto en cuanto esté. ¿Algo más?</div>
+          <p class="hero-card-foot">Una llamada de ejemplo. Su asistente usa el nombre, los servicios y las reglas de su empresa.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats-strip" aria-label="Por qué importan las llamadas perdidas">
+    <div class="wrap stats-grid">
+      <div class="big-stat"><strong>14–27%</strong><span>de las llamadas a negocios de servicios para el hogar no se contestan, según el estudio<sup><a href="#sources">1</a></sup></span></div>
+      <div class="big-stat"><strong>&lt; 3%</strong><span>de quienes caen al buzón de voz dejan un mensaje<sup><a href="#sources">2</a></sup></span></div>
+      <div class="big-stat"><strong>20%</strong><span>de los dueños de servicios para el hogar responden a clientes nuevos en menos de una hora<sup><a href="#sources">3</a></sup></span></div>
+    </div>
+  </section>
+
+  <section class="section" id="problems">
+    <div class="wrap">
+      <h2>Dónde pierden dinero los talleres</h2>
+      <ul class="steps pains">
+        <li><h3>Trabajos no aprobados sin seguimiento</h3><p>Frenos, bandas y servicios de fluidos reciben un “hoy no” en el mostrador, y luego nadie vuelve a llamar. Ese trabajo se lo lleva quien se los recuerde primero.</p></li>
+        <li><h3>Un asesor atrapado en llamadas</h3><p>Cada llamada de “¿ya está?” le quita al asesor tiempo con el cliente que tiene enfrente, y no puede contratar a otro.</p></li>
+        <li><h3>Llamadas perdidas de clientes nuevos</h3><p>Cuando la recepción está ocupada, los clientes nuevos caen al buzón de voz y llaman al siguiente taller en Google.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="what-it-does">
+    <div class="wrap narrow">
+      <h2>Lo que hace su recepcionista con IA</h2>
+      <ul class="checklist checklist-lg">
+          <li>Manda un texto por cada reparación no aprobada a los 30, 60 y 90 días, en el idioma del cliente</li>
+          <li>Contesta las llamadas de “¿ya está mi carro?” y manda textos de avance con fotos</li>
+          <li>Contesta y agenda clientes nuevos cuando la recepción está ocupada, en inglés o en español</li>
+          <li>Nunca da precios: solo agenda citas y le pasa las preguntas a su asesor</li>
+          <li>Manda recordatorios de servicio y pide reseñas a los clientes contentos</li>
+      </ul>
+      <p class="fine-print">Cada llamada empieza diciendo que es un asistente con IA y que la llamada puede ser grabada. Quien llama siempre puede pedir hablar con una persona.</p>
+    </div>
+  </section>
+
+  <section class="section" id="money-calc">
+    <div class="wrap">
+      <h2>¿Cuánto le cuestan las llamadas perdidas a su negocio de taller mecánico?</h2>
+      <p class="section-intro">Ponga sus propios números. Empezamos con valores prudentes para una empresa típica de taller mecánico.</p>
+      <div class="calc">
+        <div class="calc-inputs">
+          <h3 class="calc-sub">Sus llamadas</h3>
+          <div class="field-row">
+            <label for="m-calls">Llamadas de posibles clientes por semana</label>
+            <input type="number" id="m-calls" min="0" step="1" value="40" inputmode="numeric">
+          </div>
+          <div class="field-row">
+            <label for="m-missed">Parte de las llamadas que no se contestan: <output id="m-missed-out">15%</output>
+              <span class="hint">Los estudios lo ponen entre 14% y 27%. Cuente las de fuera de horario y horas pico.</span>
+            </label>
+            <input type="range" id="m-missed" min="0" max="60" step="1" value="15">
+          </div>
+          <div class="field-row">
+            <label for="m-book">De esas llamadas perdidas, cuántas habrían agendado: <output id="m-book-out">30%</output>
+              <span class="hint">Algunos solo tenían una pregunta. Sea honesto.</span>
+            </label>
+            <input type="range" id="m-book" min="0" max="100" step="1" value="30">
+          </div>
+          <div class="field-row">
+            <label for="m-job">Valor promedio de una orden de reparación</label>
+            <div class="input-prefix"><span>$</span><input type="number" id="m-job" min="0" step="25" value="400" inputmode="decimal"></div>
+          </div>
+          <div class="field-row">
+            <label for="m-recover">Cuántas de esas podríamos recuperar: <output id="m-recover-out">50%</output>
+              <span class="hint">No todos esperan. La mitad es un cálculo prudente.</span>
+            </label>
+            <input type="range" id="m-recover" min="0" max="100" step="5" value="50">
+          </div>
+          <h3 class="calc-sub">Su tiempo</h3>
+          <div class="field-row">
+            <label for="m-hours">Horas ahorradas por semana
+              <span class="hint">Llamadas, recordatorios y seguimientos. La <a href="../#time-calc">calculadora de tiempo</a> le puede ayudar.</span>
+            </label>
+            <input type="number" id="m-hours" min="0" step="0.5" value="5" inputmode="decimal">
+          </div>
+          <div class="field-row">
+            <label for="m-wage">Costo de una hora de ese tiempo
+              <span class="hint">Sueldo más impuestos. Su propio tiempo también cuenta.</span>
+            </label>
+            <div class="input-prefix"><span>$</span><input type="number" id="m-wage" min="0" step="1" value="25" inputmode="decimal"></div>
+          </div>
+          <h3 class="calc-sub">El costo</h3>
+          <div class="field-row">
+            <label for="m-tools">Mensualidad</label>
+            <div class="input-prefix"><span>$</span><input type="number" id="m-tools" min="0" step="1" value="297" inputmode="decimal"></div>
+          </div>
+          <div class="field-row">
+            <label for="m-setup">Instalación (un solo pago)</label>
+            <div class="input-prefix"><span>$</span><input type="number" id="m-setup" min="0" step="1" value="497" inputmode="decimal"></div>
+          </div>
+        </div>
+        <div class="calc-results" aria-live="polite">
+          <p class="result-label">Podría salir ganando cerca de</p>
+          <p class="result-big" id="m-net">$0</p>
+          <p class="result-label result-sub">en el primer año</p>
+          <dl class="result-list">
+            <div><dt>Trabajos recuperados al mes</dt><dd id="m-jobs">0</dd></div>
+            <div><dt>Valor de esos trabajos (año)</dt><dd id="m-revenue">$0</dd></div>
+            <div><dt>Valor del tiempo ahorrado (año)</dt><dd id="m-time-value">$0</dd></div>
+            <div><dt>Mensualidad (12 meses)</dt><dd id="m-tool-cost">−$0</dd></div>
+            <div><dt>Instalación</dt><dd id="m-setup-cost">−$0</dd></div>
+            <div><dt>Se paga solo en</dt><dd id="m-payback">—</dd></div>
+          </dl>
+          <p class="result-note">Es un cálculo, no una promesa. En su revisión gratis usaremos sus números reales de llamadas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="pricing">
+    <div class="wrap narrow center">
+      <h2>Precios sencillos y honestos</h2>
+      <p class="section-intro">Tres planes desde <strong>$147/mes</strong>. Mes a mes, sin contratos largos. Si los trabajos que agenda no cubren la mensualidad en los primeros 30 días, no la paga. <strong>Clientes fundadores:</strong> instalación de $297 en cualquier plan.</p>
+      <a href="../#pricing" class="btn btn-ghost">Comparar planes</a>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap narrow">
+      <h2>Preguntas de dueños de negocios de taller mecánico</h2>
+      <details class="faq">
+        <summary>¿Funciona con el programa de mi taller?</summary>
+        <p>Trabajamos junto con Tekmetric, Shopmonkey, Mitchell 1 y otros sistemas, y muchos ya traen mensajes de texto. Si el suyo los tiene, configuramos y manejamos el seguimiento ahí. Si no, usamos nuestro propio sistema de textos y le mandamos los detalles. Lo revisamos en la llamada gratis.</p>
+      </details>
+      <details class="faq">
+        <summary>¿No les van a molestar los textos a mis clientes?</summary>
+        <p>Tres textos amables en tres meses, con una forma fácil de pedir que paren, es lo mismo que un buen asesor que vuelve a llamar. Quien no los quiera responde STOP y no vuelve a recibir nada.</p>
+      </details>
+      <details class="faq">
+        <summary>¿Puede decirle al cliente qué tiene su carro?</summary>
+        <p>Puede compartir lo que su asesor ya escribió en la orden de trabajo, en palabras sencillas y en su idioma. No diagnostica y nunca da precios. Todo lo demás pasa a su asesor.</p>
+      </details>
+      <p class="fine-print"><a href="../#faq">Más preguntas frecuentes</a></p>
+    </div>
+  </section>
+
+  <section class="section cta" id="contact">
+    <div class="wrap narrow center">
+      <h2>Revisión gratis de llamadas y seguimiento</h2>
+      <p class="section-intro">Llamamos a su negocio fuera de horario y pedimos un estimado en línea, como lo haría un cliente nuevo, medimos cuánto tardan en responder y le mandamos un video corto de lo que encontramos. Gratis, trabaje o no con nosotros.</p>
+      <a class="btn btn-light btn-large" href="mailto:caiatrid@gmail.com?subject=Revisi%C3%B3n%20gratis%20de%20llamadas%20%28Talleres%29">Quiero mi revisión gratis</a>
+      <p class="cta-sub">O escriba a <a href="mailto:caiatrid@gmail.com">caiatrid@gmail.com</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <p><strong>Dude, It's Just AI</strong> — Ayuda con llamadas y textos para <a href="../hvac/">HVAC</a> · <a href="../plomeria/">Plomería</a> · <a href="../techos/">Techos</a> · <a href="../taller-mecanico/">Talleres</a><br><a href="../privacidad/">Privacidad</a> · <a href="../terminos/">Términos</a></p>
+      <p>© <span id="year"></span> Dude, It's Just AI</p>
+    </div>
+    <ol class="sources" id="sources">
+      <li>Estudio CallRail 2025 de 1.1 millones de clientes potenciales (14%); datos de llamadas de Invoca para servicios del hogar (27%).</li>
+      <li>Invoca, datos de llamadas de servicios para el hogar.</li>
+      <li>Encuesta de Jobber a 1,050 dueños de negocios de servicios para el hogar, diciembre de 2025.</li>
+    </ol>
+  </div>
+</footer>
+
+<script src="../../i18n-es.js"></script>
+<script src="../../app.js"></script>
+</body>
+</html>

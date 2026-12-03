@@ -174,9 +174,9 @@
 
   <section class="stats-strip" aria-label="Por qué importan las llamadas perdidas">
     <div class="wrap stats-grid">
-      <div class="big-stat"><strong>27%</strong><span>de las llamadas a negocios de servicios para el hogar no se contestan<sup><a href="#sources">1</a></sup></span></div>
-      <div class="big-stat"><strong>&lt; 3%</strong><span>de quienes caen al buzón de voz dejan un mensaje<sup><a href="#sources">1</a></sup></span></div>
-      <div class="big-stat"><strong>74%</strong><span>de los negocios de servicios no responden a clientes nuevos en 5 minutos<sup><a href="#sources">2</a></sup></span></div>
+      <div class="big-stat"><strong>14–27%</strong><span>de las llamadas a negocios de servicios para el hogar no se contestan, según el estudio<sup><a href="#sources">1</a></sup></span></div>
+      <div class="big-stat"><strong>&lt; 3%</strong><span>de quienes caen al buzón de voz dejan un mensaje<sup><a href="#sources">2</a></sup></span></div>
+      <div class="big-stat"><strong>20%</strong><span>de los dueños de servicios para el hogar responden a clientes nuevos en menos de una hora<sup><a href="#sources">3</a></sup></span></div>
     </div>
   </section>
 
@@ -198,8 +198,9 @@
           <li>Contesta cada llamada 24/7, en inglés o en español, y pregunta por el equipo, el problema y la dirección</li>
           <li>Envía las verdaderas emergencias (sin calefacción, sin aire en clima extremo) directo a su técnico de guardia</li>
           <li>Si alguien huele a gas, le dice que salga de la casa y llame primero a la compañía de gas o al 911, y luego le avisa a usted</li>
-          <li>Agenda mantenimientos y cotizaciones en su calendario o programa de trabajo</li>
+          <li>Agenda mantenimientos y estimados en su calendario o programa de trabajo</li>
           <li>Responde por texto cada llamada perdida en menos de un minuto</li>
+          <li>Da seguimiento a cada estimado de reemplazo el día 1, 3, 7 y 21</li>
           <li>Envía recordatorios de mantenimiento de temporada y de renovación de planes</li>
       </ul>
       <p class="fine-print">Cada llamada empieza diciendo que es un asistente con IA y que la llamada puede ser grabada. Quien llama siempre puede pedir hablar con una persona.</p>
@@ -219,7 +220,7 @@
           </div>
           <div class="field-row">
             <label for="m-missed">Parte de las llamadas que no se contestan: <output id="m-missed-out">20%</output>
-              <span class="hint">El promedio de la industria es cerca de 27%. Cuente las de fuera de horario y horas pico.</span>
+              <span class="hint">Los estudios lo ponen entre 14% y 27%. Cuente las de fuera de horario y horas pico.</span>
             </label>
             <input type="range" id="m-missed" min="0" max="60" step="1" value="20">
           </div>
@@ -259,7 +260,7 @@
           </div>
           <div class="field-row">
             <label for="m-setup">Instalación (un solo pago)</label>
-            <div class="input-prefix"><span>$</span><input type="number" id="m-setup" min="0" step="1" value="997" inputmode="decimal"></div>
+            <div class="input-prefix"><span>$</span><input type="number" id="m-setup" min="0" step="1" value="497" inputmode="decimal"></div>
           </div>
         </div>
         <div class="calc-results" aria-live="polite">
@@ -283,7 +284,7 @@
   <section class="section section-alt" id="pricing">
     <div class="wrap narrow center">
       <h2>Precios sencillos y honestos</h2>
-      <p class="section-intro">Desde <strong>$297/mes</strong> más una instalación de un solo pago. Mes a mes, sin contratos largos. Si no agenda suficientes trabajos extra en los primeros 30 días para cubrir su costo, no paga la mensualidad.</p>
+      <p class="section-intro">Tres planes desde <strong>$147/mes</strong>. Mes a mes, sin contratos largos. Si los trabajos que agenda no cubren la mensualidad en los primeros 30 días, no la paga. <strong>Clientes fundadores:</strong> instalación de $297 en cualquier plan.</p>
       <a href="../#pricing" class="btn btn-ghost">Comparar planes</a>
     </div>
   </section>
@@ -309,9 +310,9 @@
 
   <section class="section cta" id="contact">
     <div class="wrap narrow center">
-      <h2>Revisión gratis de llamadas perdidas</h2>
-      <p class="section-intro">Llamamos a su negocio fuera de horario, como lo haría un cliente, y le mandamos una grabación corta de lo que escuchan, más un cálculo honesto de lo que le está costando. Sin presión.</p>
-      <a class="btn btn-light btn-large" href="mailto:caiatrid@gmail.com?subject=Revisi%C3%B3n%20gratis%20de%20llamadas%20perdidas%20%28HVAC%29">Quiero mi revisión gratis</a>
+      <h2>Revisión gratis de llamadas y seguimiento</h2>
+      <p class="section-intro">Llamamos a su negocio fuera de horario y pedimos un estimado en línea, como lo haría un cliente nuevo, medimos cuánto tardan en responder y le mandamos un video corto de lo que encontramos. Gratis, trabaje o no con nosotros.</p>
+      <a class="btn btn-light btn-large" href="mailto:caiatrid@gmail.com?subject=Revisi%C3%B3n%20gratis%20de%20llamadas%20%28HVAC%29">Quiero mi revisión gratis</a>
       <p class="cta-sub">O escriba a <a href="mailto:caiatrid@gmail.com">caiatrid@gmail.com</a></p>
     </div>
   </section>
@@ -321,12 +322,13 @@
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
-      <p><strong>Dude, It's Just AI</strong> — Recepcionista con IA para <a href="../hvac/">HVAC</a> · <a href="../plomeria/">Plomería</a> · <a href="../techos/">Techos</a></p>
+      <p><strong>Dude, It's Just AI</strong> — Ayuda con llamadas y textos para <a href="../hvac/">HVAC</a> · <a href="../plomeria/">Plomería</a> · <a href="../techos/">Techos</a> · <a href="../taller-mecanico/">Talleres</a><br><a href="../privacidad/">Privacidad</a> · <a href="../terminos/">Términos</a></p>
       <p>© <span id="year"></span> Dude, It's Just AI</p>
     </div>
     <ol class="sources" id="sources">
+      <li>Estudio CallRail 2025 de 1.1 millones de clientes potenciales (14%); datos de llamadas de Invoca para servicios del hogar (27%).</li>
       <li>Invoca, datos de llamadas de servicios para el hogar.</li>
-      <li>Estudio Blazeo 2026 de 573 negocios de servicios.</li>
+      <li>Encuesta de Jobber a 1,050 dueños de negocios de servicios para el hogar, diciembre de 2025.</li>
     </ol>
   </div>
 </footer>

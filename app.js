@@ -14,139 +14,164 @@ const num = el => Math.max(0, parseFloat(el.value) || 0);
 /* ---------- Industry examples ---------- */
 let INDUSTRIES = [
   {
-    id: "restaurants", icon: "🍽️", name: "Restaurants & cafés",
-    tasks: [
-      "Answer phone and website questions about hours, menu and allergies",
-      "Take reservations and catering inquiries around the clock",
-      "Reply to online reviews in your own voice",
-      "Write weekly specials posts for social media",
-      "Turn supplier invoices into a simple cost spreadsheet"
+    "id": "home-services",
+    "icon": "🔧",
+    "name": "Contractors & trades",
+    "also": "Plumbing, HVAC, roofing, electrical, painting, remodeling, landscaping, cleaning, pest control, towing",
+    "tasks": [
+      "Answer every call 24/7, in English or Spanish, even when you're on a roof",
+      "Text back every missed call within a minute, before they call the next company",
+      "Follow up on every estimate on day 1, 3, 7 and 21 until they say yes or no",
+      "Send emergencies straight to your phone and book the rest into Jobber or Housecall Pro",
+      "Ask for a Google review after every paid job and remind customers who haven't paid"
     ],
-    story: {
-      title: "A family diner stops missing calls at dinner rush",
-      who: "Family-owned diner, 14 employees",
-      body: "During the evening rush nobody could get to the phone, so calls about takeout and large tables went unanswered. An AI phone assistant now answers common questions, takes catering requests and texts the details to the manager. The owner also uses AI to draft review replies on Sunday mornings in ten minutes instead of an hour.",
-      stats: [["6 hrs", "saved each week"], ["~40", "calls answered per week that used to ring out"], ["$90", "per month in tools"]],
-      tools: "AI phone answering, review reply drafts, social post writer"
+    "story": {
+      "title": "A plumbing company stops losing estimates it already gave",
+      "who": "Example: family plumbing & heating company, 7 technicians",
+      "body": "The owner gave plenty of water heater and repipe estimates, then got too busy to call anyone back. Now every estimate gets a friendly text in the customer's language on day 1, 3, 7 and 21, and calls the office misses get a text back within a minute. Every Monday the owner sees which estimates said yes and which jobs were booked.",
+      "stats": [
+        [
+          "4 texts",
+          "per estimate, in English or Spanish"
+        ],
+        [
+          "~1 min",
+          "to text back any missed call"
+        ],
+        [
+          "1 job",
+          "a month usually covers the fee"
+        ]
+      ],
+      "tools": "Missed-call text-back, estimate follow-up, bilingual answering, weekly report"
     }
   },
   {
-    id: "retail", icon: "🛍️", name: "Retail shops",
-    tasks: [
-      "Write product descriptions for your online store",
-      "Answer “Do you have this in stock?” messages",
-      "Draft the weekly email newsletter",
-      "Spot which items are selling slowly",
-      "Create signs, flyers and holiday promotions"
+    "id": "auto",
+    "icon": "🚗",
+    "name": "Auto repair shops",
+    "tasks": [
+      "Follow up on every declined repair at 30, 60 and 90 days",
+      "Answer “is my car ready?” calls so your advisor can sell",
+      "Send status texts with photos, in English or Spanish",
+      "Answer and book new customers when the front desk is busy",
+      "Send service-due reminders and ask for reviews"
     ],
-    story: {
-      title: "A gift shop gets its online store finished",
-      who: "Independent gift & home shop, 4 employees",
-      body: "The owner had 300 products waiting to be listed online because writing descriptions took forever. Using AI, she now snaps a photo, adds a few notes, and gets a ready-to-edit description in seconds. A chat assistant on the website answers stock and shipping questions after hours.",
-      stats: [["300", "products listed in two weekends"], ["5 hrs", "saved each week"], ["18%", "more online orders after 3 months"]],
-      tools: "Product description writer, website chat assistant, newsletter drafts"
+    "story": {
+      "title": "A repair shop wins back the work customers put off",
+      "who": "Example: independent shop, 5 bays",
+      "body": "Customers kept saying “not today” to brakes and timing belts, and nobody followed up. Now every declined repair gets a friendly text at 30, 60 and 90 days, in the customer's language. Status updates go out by text, so the advisor spends less time on “is it ready?” calls and more time with customers at the counter.",
+      "stats": [
+        [
+          "30·60·90",
+          "day texts on every declined repair"
+        ],
+        [
+          "EN/ES",
+          "status texts customers can read"
+        ],
+        [
+          "0",
+          "new software for your advisor"
+        ]
+      ],
+      "tools": "Declined-work follow-up, status texts, overflow answering, service reminders"
     }
   },
   {
-    id: "home-services", icon: "🔧", name: "Plumbing, HVAC & roofing",
-    tasks: [
-      "Answer every call 24/7, including nights and weekends",
-      "Text back missed callers within a minute, before they call a competitor",
-      "Book jobs straight into Jobber, Housecall Pro or your calendar",
-      "Send emergencies (no heat, burst pipe, roof leak) to the on-call tech",
-      "Follow up on quotes and ask happy customers for reviews"
+    "id": "salons",
+    "icon": "💈",
+    "name": "Barbershops & salons",
+    "tasks": [
+      "Reply to Instagram and WhatsApp messages at any hour and send the booking link",
+      "Text your waitlist when someone cancels and fill the chair",
+      "Nudge regulars who are overdue at 5 to 8 weeks",
+      "Send reminders so fewer people no-show",
+      "Ask happy clients for a Google review"
     ],
-    story: {
-      title: "A plumbing company stops losing after-hours calls",
-      who: "Example: family plumbing & heating company, 7 technicians",
-      body: "After 5 p.m. every call went to voicemail, and almost nobody left a message. Now an AI assistant answers, tells callers it's an AI, asks what's wrong and where they are, and books routine jobs for the morning. Burst pipes and no-heat calls are texted straight to the on-call tech. Every Monday the owner gets a one-page report of calls answered and jobs booked.",
-      stats: [["0", "after-hours calls sent to voicemail"], ["~1 min", "to text back any missed call"], ["1 job", "a month covers the fee"]],
-      tools: "AI call answering, missed-call text-back, job booking, weekly report"
+    "story": {
+      "title": "A barbershop stops losing clients in the DMs",
+      "who": "Example: neighborhood barbershop, 4 chairs",
+      "body": "Half the bookings came through Instagram and WhatsApp messages the barbers answered between cuts, or forgot to answer. Now every message gets a quick reply with the booking link, cancellations go out to a waitlist, and regulars get a nudge when they're overdue. The barbers keep cutting.",
+      "stats": [
+        [
+          "24/7",
+          "replies to Instagram and WhatsApp"
+        ],
+        [
+          "5–8 wks",
+          "rebooking nudge for each regular"
+        ],
+        [
+          "1 chair",
+          "filled a day can be worth $1,500+ a month"
+        ]
+      ],
+      "tools": "Message replies, waitlist fill, rebooking nudges, review requests"
     }
   },
   {
-    id: "salons", icon: "💇", name: "Salons & spas",
-    tasks: [
-      "Book, move and confirm appointments by text",
-      "Fill last-minute cancellations from a waitlist",
-      "Send “time for your next visit” reminders",
-      "Write posts showing off recent work",
-      "Answer pricing and service questions"
+    "id": "accounting",
+    "icon": "📊",
+    "name": "Tax preparers & bookkeepers",
+    "tasks": [
+      "Send each client their document checklist and reminders by text",
+      "Collect documents through a secure upload link, not WhatsApp photos",
+      "Answer common questions and book appointments after hours",
+      "Send status updates like “your return was filed”",
+      "Set it up in October, before the season starts"
     ],
-    story: {
-      title: "A salon fills its cancellations automatically",
-      who: "Hair salon, 6 stylists",
-      body: "Front-desk time was eaten up by rescheduling texts. An AI booking assistant now handles changes by text, and when someone cancels it offers the slot to clients on a waitlist. Stylists spend less time on their phones between clients.",
-      stats: [["7 hrs", "of front-desk time saved weekly"], ["70%", "of cancellations re-filled"], ["$45", "per month in tools"]],
-      tools: "Text booking assistant, waitlist automation, rebooking reminders"
+    "story": {
+      "title": "A tax office stops chasing documents by hand",
+      "who": "Example: family tax and bookkeeping office, 3 preparers",
+      "body": "Every season the office sent the same “we still need your W-2” message hundreds of times, and clients sent photos of documents through WhatsApp. Now each client gets a checklist and reminders in their language, uploads everything through a secure link, and gets a text when their return is filed.",
+      "stats": [
+        [
+          "1 link",
+          "secure upload instead of WhatsApp photos"
+        ],
+        [
+          "Oct–Apr",
+          "set up before the season"
+        ],
+        [
+          "EN/ES",
+          "reminders in the client's language"
+        ]
+      ],
+      "tools": "Document reminders, secure upload link, after-hours booking, status texts"
     }
   },
   {
-    id: "medical", icon: "🦷", name: "Dental & medical offices",
-    tasks: [
-      "Send appointment reminders and confirmations",
-      "Help patients fill out forms before they arrive",
-      "Draft answers to common billing and insurance questions",
-      "Summarize notes for staff (with privacy-approved tools)",
-      "Recall patients who are due for a checkup"
+    "id": "real-estate",
+    "icon": "🏡",
+    "name": "Real estate agents",
+    "tasks": [
+      "Reply to every new lead within 5 minutes, day or night, in English or Spanish",
+      "Set up the follow-up in the CRM you already pay for",
+      "Write listing descriptions in both languages",
+      "Follow up after open houses",
+      "Never describe neighborhoods by who lives there (fair housing)"
     ],
-    story: {
-      title: "A dental office cuts no-shows and phone tag",
-      who: "Two-dentist family practice, 9 staff",
-      body: "Using a privacy-compliant patient messaging tool, the office now sends friendly reminders, lets patients confirm by text, and sends forms ahead of time. The front desk spends less time on the phone and more time with the people in the waiting room.",
-      stats: [["−35%", "fewer no-shows"], ["10 hrs", "of phone time saved weekly"], ["5 min", "faster check-in"]],
-      tools: "HIPAA-compliant reminders, digital intake forms, recall campaigns"
-    }
-  },
-  {
-    id: "accounting", icon: "📊", name: "Bookkeeping & accounting",
-    tasks: [
-      "Read receipts and invoices and enter them for you",
-      "Sort transactions into the right categories",
-      "Chase clients for missing documents",
-      "Draft plain-English summaries of monthly numbers",
-      "Answer routine client emails"
-    ],
-    story: {
-      title: "A bookkeeper gets through tax season without weekends",
-      who: "Solo bookkeeper with 40 small-business clients",
-      body: "Most of the job was typing numbers from receipts. AI now reads receipts and bank statements and suggests categories; she checks and approves them. Automatic reminders collect missing paperwork, so she isn't sending the same email forty times.",
-      stats: [["12 hrs", "saved each week in busy season"], ["8", "new clients taken on"], ["0", "weekends worked in April"]],
-      tools: "Receipt reading, transaction categorizing, document reminders"
-    }
-  },
-  {
-    id: "real-estate", icon: "🏡", name: "Real estate",
-    tasks: [
-      "Write listing descriptions from your notes",
-      "Reply to new leads within minutes, day or night",
-      "Keep in touch with past clients",
-      "Summarize long documents and inspection reports",
-      "Create social posts for new listings and open houses"
-    ],
-    story: {
-      title: "An agent answers every new lead in under 5 minutes",
-      who: "Independent agent with one assistant",
-      body: "Leads from listing sites often waited hours for a reply — and went with another agent. An AI assistant now replies right away, asks a few qualifying questions and books a call on the agent's calendar. Listing descriptions that took an hour now take ten minutes.",
-      stats: [["< 5 min", "reply to new leads"], ["6 hrs", "saved each week"], ["2", "extra closings in 6 months"]],
-      tools: "Lead response assistant, listing writer, client check-in emails"
-    }
-  },
-  {
-    id: "auto", icon: "🚗", name: "Auto repair",
-    tasks: [
-      "Explain repairs to customers in plain language",
-      "Send “your car is ready” and service-due texts",
-      "Answer calls about hours, pricing and availability",
-      "Look up repair information faster",
-      "Ask for reviews after each visit"
-    ],
-    story: {
-      title: "A repair shop keeps customers updated without phone calls",
-      who: "Independent auto shop, 5 bays",
-      body: "Service writers spent hours calling customers with updates. Now the shop sends automatic texts with photos and a plain-English explanation of what needs fixing and why. Customers approve work by text, and service-due reminders bring them back.",
-      stats: [["9 hrs", "of phone calls saved weekly"], ["+22%", "approved repairs"], ["4.8★", "average review rating"]],
-      tools: "Customer update texts, repair explanations, service reminders"
+    "story": {
+      "title": "An agent answers every new lead in minutes",
+      "who": "Example: independent agent with one assistant",
+      "body": "Leads from listing sites and ads arrived at night and waited until morning. Now each one gets a reply within minutes in the buyer's language, a few simple questions, and a link to book a call. The follow-up runs inside the CRM the agent was already paying for.",
+      "stats": [
+        [
+          "< 5 min",
+          "reply to every new lead"
+        ],
+        [
+          "EN/ES",
+          "listing descriptions in both languages"
+        ],
+        [
+          "0",
+          "new CRM to learn"
+        ]
+      ],
+      "tools": "Lead reply, CRM follow-up setup, bilingual listing descriptions"
     }
   }
 ];
@@ -169,6 +194,7 @@ function renderIndustry(id) {
   panelEl.innerHTML = `
     <div class="panel-card">
       <h3>${L.whereHelps(ind.name)}</h3>
+      ${ind.also ? `<p class="industry-also">${ind.also}</p>` : ""}
       <ul class="checklist">${ind.tasks.map(t => `<li>${t}</li>`).join("")}</ul>
     </div>
     <article class="panel-card story">

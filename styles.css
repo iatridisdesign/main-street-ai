@@ -290,3 +290,18 @@ input[type="range"] { width: 100%; accent-color: var(--accent); }
   .brand { font-size: .92rem; }
   .brand-mark { display: none; }
 }
+
+/* Three-plan pricing, founding offer, guarantee */
+.plans-3 { grid-template-columns: repeat(3, 1fr); max-width: 1080px; }
+.plan-for { color: var(--warm); font-size: .9rem; font-weight: 600; margin: -.3em 0 .8em; }
+.founding { max-width: 860px; margin: 0 auto 2em; padding: 14px 20px; background: #f7e6da; color: #6b3416; border-radius: 12px; font-size: 1rem; text-align: center; }
+.guarantee { max-width: 760px; margin: 2em auto 0; color: var(--ink); font-size: 1rem; text-align: center; }
+.industry-also { color: var(--ink-soft); font-size: .92rem; margin: -.4em 0 1em; }
+.fine-print { color: var(--ink-soft); }
+@media (max-width: 900px) { .plans-3 { grid-template-columns: 1fr; max-width: 520px; } }
+
+/* Privacy and terms pages */
+.legal h1 { font-size: clamp(1.9rem, 4vw, 2.6rem); }
+.legal h2 { font-size: 1.3rem; margin-top: 1.6em; }
+.legal ul { padding-left: 1.2em; }
+.legal li { margin-bottom: .4em; }

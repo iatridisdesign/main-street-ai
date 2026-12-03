@@ -20,15 +20,15 @@ UI = {
     "home": "Home", "cta1": "See what missed calls cost you", "cta2": "Get a free missed-call check",
     "call_title": "What a call sounds like", "ai": "AI assistant", "caller": "Caller",
     "call_note": "An example call. Your assistant uses your company name, services and rules.",
-    "stats": ["of calls to home-service businesses go unanswered", "of callers sent to voicemail actually leave a message",
-              "of service businesses don't reply to new leads within 5 minutes"],
+    "stats": ["of calls to home-service businesses go unanswered, depending on the study", "of callers sent to voicemail actually leave a message",
+              "of home-service owners reply to new leads within an hour"],
     "stats_label": "Why missed calls matter",
     "does_h2": "What your AI answering service does",
     "disclose": "Every call starts by saying it's an AI assistant and that the call may be recorded. Callers can always ask for a person.",
     "calc_h2": "What are missed calls costing your {b} business?",
     "calc_intro": "Put in your own numbers. We start with cautious defaults for a typical {b} company.",
     "your_calls": "Your calls", "calls": "Calls from potential customers per week",
-    "missed": "Share of calls that go unanswered", "missed_hint": "The industry average is about 27%. Count after-hours and busy times.",
+    "missed": "Share of calls that go unanswered", "missed_hint": "Studies put it between 14% and 27%. Count after-hours and busy times.",
     "recover": "How many of those we could win back", "recover_hint": "Not every caller waits. Half is a cautious guess.",
     "your_time": "Your time", "hours": "Hours saved per week",
     "hours_hint": 'Phone tag, reminders and follow-ups. The <a href="{home}#time-calc">time calculator</a> can help.',
@@ -39,12 +39,12 @@ UI = {
             "Monthly fee (12 months)", "Setup", "Pays for itself in"],
     "res_note": "An estimate, not a promise. In your free missed-call check we'll use your real call numbers instead.",
     "price_h2": "Simple, honest pricing",
-    "price_text": "From <strong>$297/month</strong> plus a one-time setup. Month-to-month, no long contracts. If it doesn't book enough extra jobs in the first 30 days to cover its cost, you don't pay the monthly fee.",
+    "price_text": "Three plans from <strong>$147/month</strong>. Month-to-month, no long contracts. If the jobs it books don't cover the monthly fee in the first 30 days, you don't pay it. <strong>Founding customers:</strong> $297 setup on any plan.",
     "compare": "Compare plans", "faq_h2": "Questions from {b} business owners", "more_faq": "More common questions",
-    "contact_h2": "Free missed-call check",
-    "contact_text": "We'll call your business after hours, just like a customer would, and send you a short recording of what they hear, plus an honest estimate of what it's costing you. No pressure.",
-    "contact_btn": "Get my free check", "subject": "Free missed-call check", "or_email": "Or email",
-    "footer": "AI answering for", "sources": ["Invoca, home-services call data.", "Blazeo 2026 benchmark of 573 service businesses."],
+    "contact_h2": "Free missed-call &amp; follow-up audit",
+    "contact_text": "We'll call your business after hours and ask for an estimate online, just like a new customer would, time how long it takes to hear back, and send you a short video of what we found. Free, whether or not you work with us.",
+    "contact_btn": "Get my free audit", "subject": "Free missed-call audit", "or_email": "Or email",
+    "footer": "Phone and text help for", "sources": ["CallRail 2025 benchmark of 1.1 million leads (14%); Invoca home-services call data (27%).", "Invoca, home-services call data.", "Jobber survey of 1,050 home service business owners, December 2025."],
     "service_name": "AI answering service for {s} businesses", "service_type": "AI answering service",
   },
   "es": {
@@ -53,15 +53,15 @@ UI = {
     "home": "Inicio", "cta1": "Vea cuánto le cuestan las llamadas perdidas", "cta2": "Pida una revisión gratis",
     "call_title": "Así suena una llamada", "ai": "Asistente con IA", "caller": "Cliente",
     "call_note": "Una llamada de ejemplo. Su asistente usa el nombre, los servicios y las reglas de su empresa.",
-    "stats": ["de las llamadas a negocios de servicios para el hogar no se contestan", "de quienes caen al buzón de voz dejan un mensaje",
-              "de los negocios de servicios no responden a clientes nuevos en 5 minutos"],
+    "stats": ["de las llamadas a negocios de servicios para el hogar no se contestan, según el estudio", "de quienes caen al buzón de voz dejan un mensaje",
+              "de los dueños de servicios para el hogar responden a clientes nuevos en menos de una hora"],
     "stats_label": "Por qué importan las llamadas perdidas",
     "does_h2": "Lo que hace su recepcionista con IA",
     "disclose": "Cada llamada empieza diciendo que es un asistente con IA y que la llamada puede ser grabada. Quien llama siempre puede pedir hablar con una persona.",
     "calc_h2": "¿Cuánto le cuestan las llamadas perdidas a su negocio de {b}?",
     "calc_intro": "Ponga sus propios números. Empezamos con valores prudentes para una empresa típica de {b}.",
     "your_calls": "Sus llamadas", "calls": "Llamadas de posibles clientes por semana",
-    "missed": "Parte de las llamadas que no se contestan", "missed_hint": "El promedio de la industria es cerca de 27%. Cuente las de fuera de horario y horas pico.",
+    "missed": "Parte de las llamadas que no se contestan", "missed_hint": "Los estudios lo ponen entre 14% y 27%. Cuente las de fuera de horario y horas pico.",
     "recover": "Cuántas de esas podríamos recuperar", "recover_hint": "No todos esperan. La mitad es un cálculo prudente.",
     "your_time": "Su tiempo", "hours": "Horas ahorradas por semana",
     "hours_hint": 'Llamadas, recordatorios y seguimientos. La <a href="{home}#time-calc">calculadora de tiempo</a> le puede ayudar.',
@@ -72,12 +72,12 @@ UI = {
             "Mensualidad (12 meses)", "Instalación", "Se paga solo en"],
     "res_note": "Es un cálculo, no una promesa. En su revisión gratis usaremos sus números reales de llamadas.",
     "price_h2": "Precios sencillos y honestos",
-    "price_text": "Desde <strong>$297/mes</strong> más una instalación de un solo pago. Mes a mes, sin contratos largos. Si no agenda suficientes trabajos extra en los primeros 30 días para cubrir su costo, no paga la mensualidad.",
+    "price_text": "Tres planes desde <strong>$147/mes</strong>. Mes a mes, sin contratos largos. Si los trabajos que agenda no cubren la mensualidad en los primeros 30 días, no la paga. <strong>Clientes fundadores:</strong> instalación de $297 en cualquier plan.",
     "compare": "Comparar planes", "faq_h2": "Preguntas de dueños de negocios de {b}", "more_faq": "Más preguntas frecuentes",
-    "contact_h2": "Revisión gratis de llamadas perdidas",
-    "contact_text": "Llamamos a su negocio fuera de horario, como lo haría un cliente, y le mandamos una grabación corta de lo que escuchan, más un cálculo honesto de lo que le está costando. Sin presión.",
-    "contact_btn": "Quiero mi revisión gratis", "subject": "Revisión gratis de llamadas perdidas", "or_email": "O escriba a",
-    "footer": "Recepcionista con IA para", "sources": ["Invoca, datos de llamadas de servicios para el hogar.", "Estudio Blazeo 2026 de 573 negocios de servicios."],
+    "contact_h2": "Revisión gratis de llamadas y seguimiento",
+    "contact_text": "Llamamos a su negocio fuera de horario y pedimos un estimado en línea, como lo haría un cliente nuevo, medimos cuánto tardan en responder y le mandamos un video corto de lo que encontramos. Gratis, trabaje o no con nosotros.",
+    "contact_btn": "Quiero mi revisión gratis", "subject": "Revisión gratis de llamadas", "or_email": "O escriba a",
+    "footer": "Ayuda con llamadas y textos para", "sources": ["Estudio CallRail 2025 de 1.1 millones de clientes potenciales (14%); datos de llamadas de Invoca para servicios del hogar (27%).", "Invoca, datos de llamadas de servicios para el hogar.", "Encuesta de Jobber a 1,050 dueños de negocios de servicios para el hogar, diciembre de 2025."],
     "service_name": "Recepcionista con IA para negocios de {s}", "service_type": "Recepcionista con IA",
   },
 }
@@ -107,6 +107,7 @@ PAGES = [
         "If a caller smells gas, tells them to leave the house and call the gas company or 911 first, then alerts you",
         "Books tune-ups and estimates into your calendar or job software",
         "Texts back every missed call within a minute",
+        "Follows up on every replacement estimate on day 1, 3, 7 and 21",
         "Sends seasonal tune-up and maintenance-plan reminders",
       ],
       "call": [
@@ -143,8 +144,9 @@ PAGES = [
         "Contesta cada llamada 24/7, en inglés o en español, y pregunta por el equipo, el problema y la dirección",
         "Envía las verdaderas emergencias (sin calefacción, sin aire en clima extremo) directo a su técnico de guardia",
         "Si alguien huele a gas, le dice que salga de la casa y llame primero a la compañía de gas o al 911, y luego le avisa a usted",
-        "Agenda mantenimientos y cotizaciones en su calendario o programa de trabajo",
+        "Agenda mantenimientos y estimados en su calendario o programa de trabajo",
         "Responde por texto cada llamada perdida en menos de un minuto",
+        "Da seguimiento a cada estimado de reemplazo el día 1, 3, 7 y 21",
         "Envía recordatorios de mantenimiento de temporada y de renovación de planes",
       ],
       "call": [
@@ -216,15 +218,15 @@ PAGES = [
       "pains": [
         ("Está debajo de un lavabo cuando suena", "Si usted mismo maneja la camioneta, no puede contestar a mitad de un trabajo. Casi nadie deja mensaje; simplemente llaman al siguiente plomero."),
         ("Emergencias fuera de horario", "Tuberías rotas, drenajes tapados y falta de agua caliente pasan de noche y en fin de semana, y son los trabajos por los que los clientes más pagan."),
-        ("Cotizaciones sin respuesta", "Muchas cotizaciones de calentadores y cambios de tubería se quedan sin respuesta. Un texto amable de seguimiento unos días después recupera una parte."),
+        ("Estimados sin respuesta", "Muchos estimados de calentadores y cambios de tubería se quedan sin respuesta. Un texto amable de seguimiento unos días después recupera una parte."),
       ],
       "does": [
         "Contesta cada llamada 24/7, en inglés o en español, y pregunta qué pasa, dónde y qué tan urgente es",
         "Envía las emergencias (fugas activas, drenajes que se regresan) directo a su teléfono",
         "Recuerda a quien tiene una fuga activa que cierre la llave principal del agua si puede",
-        "Agenda destapes de drenaje, cotizaciones de calentadores y otros trabajos de rutina",
+        "Agenda destapes de drenaje, estimados de calentadores y otros trabajos de rutina",
         "Responde por texto cada llamada perdida en menos de un minuto",
-        "Da seguimiento a cotizaciones abiertas y pide reseñas a clientes contentos",
+        "Da seguimiento a estimados pendientes y pide reseñas a clientes contentos",
       ],
       "call": [
         ("ai", "Gracias por llamar a Acme Plumbing. Soy el asistente con IA de la empresa, y esta llamada puede ser grabada. ¿Qué está pasando?"),
@@ -238,7 +240,7 @@ PAGES = [
       "job_label": "Valor promedio de un trabajo",
       "faqs": [
         ("Trabajo solo con una camioneta. ¿Me conviene?", "Muchas veces es a quien más le conviene, porque no hay nadie más que conteste el teléfono. Una emergencia al mes que habría perdido normalmente cubre el costo. La calculadora de arriba muestra sus números."),
-        ("¿Va a dar precios por teléfono?", "Solo lo que usted le indique, como su tarifa normal de visita. Nunca da cotizaciones definitivas. Todo lo que necesita una cotización real se agenda para usted o su técnico."),
+        ("¿Va a dar precios por teléfono?", "Solo lo que usted le indique, como su tarifa normal de visita. Nunca da precios definitivos. Todo lo que necesita un estimado real se agenda para usted o su técnico."),
         ("¿Puede avisarme solo en emergencias reales?", "Sí. Usted decide qué es lo bastante urgente para mandarle un texto o llamarle de inmediato. Todo lo demás espera en una lista que usted revisa cuando pueda."),
       ],
     },
@@ -303,7 +305,7 @@ PAGES = [
         "Envía las goteras activas directo a su teléfono",
         "Agenda inspecciones en su calendario y manda recordatorios",
         "Responde por texto cada llamada perdida en menos de un minuto",
-        "Da seguimiento a cotizaciones y pide reseñas a clientes con trabajos terminados",
+        "Da seguimiento a estimados y pide reseñas a clientes con trabajos terminados",
       ],
       "call": [
         ("ai", "Gracias por llamar a Acme Roofing. Soy el asistente con IA de la empresa, y esta llamada puede ser grabada. ¿En qué le puedo ayudar?"),
@@ -319,6 +321,83 @@ PAGES = [
         ("¿Aguanta una avalancha de llamadas por tormenta?", "Sí. Contesta muchas llamadas al mismo tiempo, así que una tormenta que trae 50 llamadas en una mañana no se convierte en 40 mensajes de voz. Usted recibe una lista clara de solicitudes de inspección."),
         ("¿Puede preguntar por reclamos al seguro?", "Sí. Puede preguntar si el dueño ya presentó un reclamo y anotar su compañía de seguros, para que usted sepa a qué va. No da asesoría de seguros ni legal."),
         ("Trabajamos por temporada. ¿Lo puedo pausar?", "Sí. Los planes son mes a mes, y muchas empresas de techos mantienen un plan básico en temporada baja para no perder llamadas de tormenta."),
+      ],
+    },
+  },
+  {
+    "calls": 40, "missed": 15, "book": 30, "job": 400, "recover": 50,
+    "en": {
+      "slug": "auto-repair", "short": "Auto repair", "in_text": "auto repair",
+      "title": "Auto Repair Follow-Up & AI Answering | Dude, It's Just AI",
+      "desc": "Follow up on every declined repair, answer “is my car ready?” calls and text customers in English or Spanish, so your advisor can sell.",
+      "og_title": "Auto repair shops: win back the work customers put off",
+      "eyebrow": "For independent auto repair shops",
+      "h1": "Half your customers are putting off work. Don't let them forget you.",
+      "lead": "We follow up on every declined repair at 30, 60 and 90 days, answer the “is my car ready?” calls, and text customers in English or Spanish, so your service advisor can spend the day selling instead of on the phone.",
+      "pains_h2": "Where auto shops lose money",
+      "pains": [
+        ("Declined work nobody follows up", "Brakes, belts and fluid services get a “not today” at the counter, and then nobody calls back. That work goes to whoever reminds them first."),
+        ("An advisor buried in status calls", "Every “is it ready?” call pulls your advisor away from the customer in front of them, and you can't hire another one."),
+        ("Missed calls from new customers", "When the front desk is busy, new customers get voicemail and call the next shop on Google."),
+      ],
+      "does": [
+        "Texts every declined repair at 30, 60 and 90 days, in the customer's language",
+        "Answers “is my car ready?” calls and sends status texts with photos",
+        "Answers and books new customers when the front desk is busy, in English or Spanish",
+        "Never quotes prices, only books appointments and passes questions to your advisor",
+        "Sends service-due reminders and asks happy customers for a review",
+      ],
+      "call": [
+        ("ai", "Thanks for calling Acme Auto Repair. I'm the shop's AI assistant, and this call may be recorded. How can I help?"),
+        ("caller", "Hi, I dropped off a silver Camry this morning. Is it ready?"),
+        ("ai", "Let me check. Can I have the last name on the work order?"),
+        ("caller", "Lopez."),
+        ("ai", "Thanks, Ms. Lopez. It's on the lift now and should be ready by 4 p.m. I'll text you as soon as it's done. Anything else?"),
+      ],
+      "book_label": "Of those missed callers, how many would have booked",
+      "book_hint": "Some were just asking a question. Be honest.",
+      "job_label": "Average repair order",
+      "faqs": [
+        ("Does it work with my shop software?", "We work alongside Tekmetric, Shopmonkey, Mitchell 1 and other shop systems, and many already have texting built in. If yours does, we set up and run the follow-up there. If not, we use our own texting and send you the details. We'll check yours on the free call."),
+        ("Won't declined-work texts annoy my customers?", "Three friendly texts over three months, with an easy way to say stop, is about the same as a good advisor calling back. Customers who don't want them reply STOP and never hear from it again."),
+        ("Can it tell customers what's wrong with their car?", "It can share what your advisor already wrote on the work order, in plain words and in their language. It doesn't diagnose and never quotes prices. Anything else goes to your advisor."),
+      ],
+    },
+    "es": {
+      "slug": "taller-mecanico", "short": "Talleres", "in_text": "taller mecánico",
+      "title": "Seguimiento y contestador para talleres | Dude, It's Just AI",
+      "desc": "Seguimiento a cada reparación no aprobada, respuesta a “¿ya está mi carro?” y textos en inglés o español, para que su asesor pueda vender.",
+      "og_title": "Talleres mecánicos: recupere los trabajos que el cliente dejó para después",
+      "eyebrow": "Para talleres mecánicos independientes",
+      "h1": "La mitad de sus clientes está posponiendo trabajos. Que no se olviden de usted.",
+      "lead": "Le damos seguimiento a cada reparación no aprobada a los 30, 60 y 90 días, contestamos las llamadas de “¿ya está mi carro?” y les mandamos textos a sus clientes en inglés o en español, para que su asesor pase el día vendiendo y no en el teléfono.",
+      "pains_h2": "Dónde pierden dinero los talleres",
+      "pains": [
+        ("Trabajos no aprobados sin seguimiento", "Frenos, bandas y servicios de fluidos reciben un “hoy no” en el mostrador, y luego nadie vuelve a llamar. Ese trabajo se lo lleva quien se los recuerde primero."),
+        ("Un asesor atrapado en llamadas", "Cada llamada de “¿ya está?” le quita al asesor tiempo con el cliente que tiene enfrente, y no puede contratar a otro."),
+        ("Llamadas perdidas de clientes nuevos", "Cuando la recepción está ocupada, los clientes nuevos caen al buzón de voz y llaman al siguiente taller en Google."),
+      ],
+      "does": [
+        "Manda un texto por cada reparación no aprobada a los 30, 60 y 90 días, en el idioma del cliente",
+        "Contesta las llamadas de “¿ya está mi carro?” y manda textos de avance con fotos",
+        "Contesta y agenda clientes nuevos cuando la recepción está ocupada, en inglés o en español",
+        "Nunca da precios: solo agenda citas y le pasa las preguntas a su asesor",
+        "Manda recordatorios de servicio y pide reseñas a los clientes contentos",
+      ],
+      "call": [
+        ("ai", "Gracias por llamar a Acme Auto Repair. Soy el asistente con IA del taller, y esta llamada puede ser grabada. ¿En qué le puedo ayudar?"),
+        ("caller", "Hola, dejé un Camry plateado esta mañana. ¿Ya está listo?"),
+        ("ai", "Déjeme revisar. ¿Me da el apellido de la orden de trabajo?"),
+        ("caller", "López."),
+        ("ai", "Gracias, señora López. Está en el elevador y debe estar listo a las 4 p. m. Le mando un texto en cuanto esté. ¿Algo más?"),
+      ],
+      "book_label": "De esas llamadas perdidas, cuántas habrían agendado",
+      "book_hint": "Algunos solo tenían una pregunta. Sea honesto.",
+      "job_label": "Valor promedio de una orden de reparación",
+      "faqs": [
+        ("¿Funciona con el programa de mi taller?", "Trabajamos junto con Tekmetric, Shopmonkey, Mitchell 1 y otros sistemas, y muchos ya traen mensajes de texto. Si el suyo los tiene, configuramos y manejamos el seguimiento ahí. Si no, usamos nuestro propio sistema de textos y le mandamos los detalles. Lo revisamos en la llamada gratis."),
+        ("¿No les van a molestar los textos a mis clientes?", "Tres textos amables en tres meses, con una forma fácil de pedir que paren, es lo mismo que un buen asesor que vuelve a llamar. Quien no los quiera responde STOP y no vuelve a recibir nada."),
+        ("¿Puede decirle al cliente qué tiene su carro?", "Puede compartir lo que su asesor ya escribió en la orden de trabajo, en palabras sencillas y en su idioma. No diagnostica y nunca da precios. Todo lo demás pasa a su asesor."),
       ],
     },
   },
@@ -356,7 +435,9 @@ def page(p, lang):
     faqs = "\n".join(f'      <details class="faq">\n        <summary>{e(q)}</summary>\n        <p>{e(a)}</p>\n      </details>' for q, a in c["faqs"])
     others = " · ".join(f'<a href="../{q[lang]["slug"]}/">{e(q[lang]["short"])}</a>' for q in PAGES)
     stats = "\n".join(f'      <div class="big-stat"><strong>{n}</strong><span>{e(t)}<sup><a href="#sources">{s}</a></sup></span></div>'
-                      for n, t, s in zip(["27%", "&lt; 3%", "74%"], u["stats"], [1, 1, 2]))
+                      for n, t, s in zip(["14–27%", "&lt; 3%", "20%"], u["stats"], [1, 2, 3]))
+    legal = (f'<a href="{home}privacy/">Privacy</a> · <a href="{home}terms/">Terms</a>' if lang == "en"
+             else f'<a href="{home}privacidad/">Privacidad</a> · <a href="{home}terminos/">Términos</a>')
     srcs = "\n".join(f"      <li>{e(s)}</li>" for s in u["sources"])
     res = u["res"]
     detect = ('    if (!want && cur === "en" && !/bot|crawl|spider|slurp|preview/i.test(navigator.userAgent)) {\n'
@@ -530,7 +611,7 @@ def page(p, lang):
           </div>
           <div class="field-row">
             <label for="m-setup">{u['setup']}</label>
-            <div class="input-prefix"><span>$</span><input type="number" id="m-setup" min="0" step="1" value="997" inputmode="decimal"></div>
+            <div class="input-prefix"><span>$</span><input type="number" id="m-setup" min="0" step="1" value="497" inputmode="decimal"></div>
           </div>
         </div>
         <div class="calc-results" aria-live="polite">
@@ -581,7 +662,7 @@ def page(p, lang):
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
-      <p><strong>Dude, It's Just AI</strong> — {u['footer']} {others}</p>
+      <p><strong>Dude, It's Just AI</strong> — {u['footer']} {others}<br>{legal}</p>
       <p>© <span id="year"></span> Dude, It's Just AI</p>
     </div>
     <ol class="sources" id="sources">
