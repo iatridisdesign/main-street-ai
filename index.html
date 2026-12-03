@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Main Street AI — Never Miss Another Call</title>
+  <meta name="description" content="AI call answering and follow-up for small home-service businesses. Every call answered 24/7, every missed call texted back, jobs booked straight into your calendar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23235347'/><path d='M8 22V10l8 7 8-7v12' stroke='%23f6f1e7' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a href="#top" class="brand">
+      <span class="brand-mark" aria-hidden="true">M</span>
+      <span>Main Street AI</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <nav id="nav-links" class="nav-links">
+      <a href="#industries">Industries</a>
+      <a href="#money-calc">Calculators</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">Questions</a>
+      <a href="#contact" class="btn btn-small">Free missed-call check</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">For plumbers, HVAC, roofers &amp; other local services</p>
+        <h1>Never miss another call — or the job that came with it.</h1>
+        <p class="lead">When you're on a job, under a sink or home for dinner, the phone keeps ringing. We set up an AI assistant that answers every call 24/7, texts back anyone you missed within a minute, and books the job into your calendar. You just show up.</p>
+        <div class="hero-actions">
+          <a href="#money-calc" class="btn">See what missed calls cost you</a>
+          <a href="#contact" class="btn btn-ghost">Get a free missed-call check</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="What we set up">
+        <p class="hero-card-title">What we set up for you</p>
+        <ul class="checklist">
+          <li>Every call answered, day or night, in a friendly voice</li>
+          <li>Missed calls texted back in under 60 seconds</li>
+          <li>Jobs booked into the calendar or software you already use</li>
+          <li>Emergencies sent straight to your phone</li>
+          <li>A simple weekly report: calls, leads and jobs booked</li>
+        </ul>
+        <p class="hero-card-foot">Month-to-month. No long contracts. A real person to call when something needs changing.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-strip" aria-label="Why missed calls matter">
+    <div class="wrap stats-grid">
+      <div class="big-stat">
+        <strong>27%</strong>
+        <span>of calls to home-service businesses go unanswered<sup><a href="#sources">1</a></sup></span>
+      </div>
+      <div class="big-stat">
+        <strong>&lt; 3%</strong>
+        <span>of callers sent to voicemail actually leave a message<sup><a href="#sources">1</a></sup></span>
+      </div>
+      <div class="big-stat">
+        <strong>74%</strong>
+        <span>of service businesses don't reply to new leads within 5 minutes<sup><a href="#sources">2</a></sup></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section" id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <p class="section-intro">No big project and no tech skills needed. We start with one thing — your phone — and prove it pays before anything else.</p>
+      <ol class="steps">
+        <li>
+          <span class="step-num">1</span>
+          <h3>We check your calls</h3>
+          <p>We call your business after hours, like a customer would, and show you exactly what they hear today. Then a 20-minute chat about how you book jobs.</p>
+        </li>
+        <li>
+          <span class="step-num">2</span>
+          <h3>We set it up in a week</h3>
+          <p>Your assistant learns your services, area and hours, connects to your calendar or job software, and we test it with dozens of calls before it goes live.</p>
+        </li>
+        <li>
+          <span class="step-num">3</span>
+          <h3>You see the results</h3>
+          <p>Every week you get a short report: calls answered, leads captured, jobs booked. If it isn't paying for itself after 30 days, you don't pay the monthly fee.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- INDUSTRIES -->
+  <section class="section section-alt" id="industries">
+    <div class="wrap">
+      <h2>Examples by industry</h2>
+      <p class="section-intro">Pick the business closest to yours to see where AI tends to help and what a typical result looks like.</p>
+
+      <div class="industry-tabs" role="tablist" aria-label="Industries" id="industry-tabs"></div>
+      <div class="industry-panel" id="industry-panel" role="tabpanel" aria-live="polite"></div>
+
+      <p class="fine-print">Example stories show the kind of results businesses like these aim for. Names and details are illustrative, not real clients, and your results will vary.</p>
+    </div>
+  </section>
+
+  <!-- MONEY CALCULATOR -->
+  <section class="section" id="money-calc">
+    <div class="wrap">
+      <h2>What are missed calls costing you?</h2>
+      <p class="section-intro">Most of the money isn't in saved time — it's in the jobs you never knew you lost. Put in your own numbers; we start with cautious defaults.</p>
+
+      <div class="calc">
+        <div class="calc-inputs">
+          <h3 class="calc-sub">Your calls</h3>
+          <div class="field-row">
+            <label for="m-calls">Calls from potential customers per week</label>
+            <input type="number" id="m-calls" min="0" step="1" value="40" inputmode="numeric">
+          </div>
+          <div class="field-row">
+            <label for="m-missed">Share of calls that go unanswered: <output id="m-missed-out">20%</output>
+              <span class="hint">The industry average is about 27%. Count after-hours and busy times.</span>
+            </label>
+            <input type="range" id="m-missed" min="0" max="60" step="1" value="20">
+          </div>
+          <div class="field-row">
+            <label for="m-book">Of those missed callers, how many would have booked: <output id="m-book-out">25%</output>
+              <span class="hint">Some were just asking a question. Be honest.</span>
+            </label>
+            <input type="range" id="m-book" min="0" max="100" step="5" value="25">
+          </div>
+          <div class="field-row">
+            <label for="m-job">Average value of a job</label>
+            <div class="input-prefix"><span>$</span><input type="number" id="m-job" min="0" step="25" value="350" inputmode="decimal"></div>
+          </div>
+          <div class="field-row">
+            <label for="m-recover">How many of those we could win back: <output id="m-recover-out">50%</output>
+              <span class="hint">Not every caller waits. Half is a cautious guess.</span>
+            </label>
+            <input type="range" id="m-recover" min="0" max="100" step="5" value="50">
+          </div>
+
+          <h3 class="calc-sub">Your time</h3>
+          <div class="field-row">
+            <label for="m-hours">Hours saved per week
+              <span class="hint">Phone tag, reminders, follow-ups. Use the <a href="#time-calc">time calculator</a> below for a better number.</span>
+            </label>
+            <input type="number" id="m-hours" min="0" step="0.5" value="5" inputmode="decimal">
+          </div>
+          <div class="field-row">
+            <label for="m-wage">Cost of an hour of that time
+              <span class="hint">Pay plus taxes. Your own time counts too.</span>
+            </label>
+            <div class="input-prefix"><span>$</span><input type="number" id="m-wage" min="0" step="1" value="25" inputmode="decimal"></div>
+          </div>
+
+          <h3 class="calc-sub">The cost</h3>
+          <div class="field-row">
+            <label for="m-tools">Monthly fee</label>
+            <div class="input-prefix"><span>$</span><input type="number" id="m-tools" min="0" step="1" value="297" inputmode="decimal"></div>
+          </div>
+          <div class="field-row">
+            <label for="m-setup">One-time setup</label>
+            <div class="input-prefix"><span>$</span><input type="number" id="m-setup" min="0" step="1" value="997" inputmode="decimal"></div>
+          </div>
+        </div>
+
+        <div class="calc-results" aria-live="polite">
+          <p class="result-label">You could come out ahead by about</p>
+          <p class="result-big" id="m-net">$0</p>
+          <p class="result-label result-sub">in the first year</p>
+          <dl class="result-list">
+            <div><dt>Jobs won back per month</dt><dd id="m-jobs">0</dd></div>
+            <div><dt>Value of those jobs (year)</dt><dd id="m-revenue">$0</dd></div>
+            <div><dt>Value of time saved (year)</dt><dd id="m-time-value">$0</dd></div>
+            <div><dt>Monthly fee (12 months)</dt><dd id="m-tool-cost">−$0</dd></div>
+            <div><dt>Setup</dt><dd id="m-setup-cost">−$0</dd></div>
+            <div><dt>Pays for itself in</dt><dd id="m-payback">—</dd></div>
+          </dl>
+          <p class="result-note">An estimate, not a promise. In your free missed-call check we'll use your real call numbers instead.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIME CALCULATOR -->
+  <section class="section section-alt" id="time-calc">
+    <div class="wrap">
+      <h2>Time savings calculator</h2>
+      <p class="section-intro">Beyond the phone, AI can take over a lot of weekly busywork. Add the tasks you or your team do, and we'll estimate how much of that time you could get back.</p>
+
+      <div class="calc">
+        <div class="calc-inputs">
+          <div class="task-head" aria-hidden="true">
+            <span>Task</span><span>Hours / week</span><span>Can be automated</span><span></span>
+          </div>
+          <div id="task-list"></div>
+          <div class="task-add">
+            <label for="task-preset" class="sr-only">Add a task</label>
+            <select id="task-preset"></select>
+            <button type="button" class="btn btn-ghost btn-small" id="add-task">+ Add task</button>
+          </div>
+          <div class="field-row">
+            <label for="people">People doing these tasks
+              <span class="hint">If two people each spend these hours, enter 2.</span>
+            </label>
+            <input type="number" id="people" min="1" max="100" value="1" inputmode="numeric">
+          </div>
+        </div>
+
+        <div class="calc-results" aria-live="polite">
+          <p class="result-label">You could get back about</p>
+          <p class="result-big"><span id="t-week">0</span> <span class="unit">hours a week</span></p>
+          <dl class="result-list">
+            <div><dt>Per month</dt><dd id="t-month">0 hours</dd></div>
+            <div><dt>Per year</dt><dd id="t-year">0 hours</dd></div>
+            <div><dt>That's like</dt><dd id="t-days">0 full workdays a year</dd></div>
+          </dl>
+          <button type="button" class="btn btn-light" id="send-to-money">Add this to the money calculator ↑</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section" id="pricing">
+    <div class="wrap">
+      <h2>Simple, honest pricing</h2>
+      <p class="section-intro">Month-to-month. Cancel any time. And if your assistant doesn't book enough extra jobs in the first 30 days to cover its cost, you don't pay the monthly fee.</p>
+      <div class="plans">
+        <div class="plan">
+          <h3>Answer &amp; Text-Back</h3>
+          <p class="plan-price"><strong>$297</strong>/month</p>
+          <p class="plan-setup">+ $997 one-time setup</p>
+          <ul class="checklist">
+            <li>24/7 AI call answering</li>
+            <li>Missed-call text-back in under 60 seconds</li>
+            <li>Emergency calls sent to your phone</li>
+            <li>Weekly results report</li>
+            <li>Changes and fixes included</li>
+          </ul>
+        </div>
+        <div class="plan plan-featured">
+          <span class="plan-badge">Most popular</span>
+          <h3>Answer, Book &amp; Follow Up</h3>
+          <p class="plan-price"><strong>$497</strong>/month</p>
+          <p class="plan-setup">+ $1,497 one-time setup</p>
+          <ul class="checklist">
+            <li>Everything in Answer &amp; Text-Back</li>
+            <li>Books jobs into your calendar or job software</li>
+            <li>Follow-up texts for quotes that went quiet</li>
+            <li>Automatic review requests after each job</li>
+            <li>Monthly check-in call</li>
+          </ul>
+        </div>
+      </div>
+      <p class="fine-print center">Phone and AI usage included for normal call volumes. Card on file, billed monthly.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="wrap narrow">
+      <h2>Common questions</h2>
+      <details class="faq">
+        <summary>My job software already has an AI receptionist for $29. Why pay you?</summary>
+        <p>If that's all you need, use it — we'll tell you so on the free call. What we add is the part those tools leave to you: setting it up properly for your business, connecting it to your calendar and follow-ups, testing it, watching the results every week, and fixing things when they're not right. You get a person, not a help center.</p>
+      </details>
+      <details class="faq">
+        <summary>Will my customers know they're talking to AI?</summary>
+        <p>Yes. Every call starts by saying it's an AI assistant and that the call may be recorded. That's the law in many states, and customers trust it more when you're upfront. Anyone who wants a person can ask, and the assistant takes a message or forwards the call.</p>
+      </details>
+      <details class="faq">
+        <summary>I'm not a “tech person.” Can I really use this?</summary>
+        <p>Yes. We do all the setup. On your side, you'll get a text when a job is booked and a short report each week. If you can read a text message, you're set.</p>
+      </details>
+      <details class="faq">
+        <summary>What if the AI gets something wrong?</summary>
+        <p>It can. That's why it never quotes binding prices, sends emergencies and anything unusual straight to you, and we review calls every week to keep improving it.</p>
+      </details>
+      <details class="faq">
+        <summary>Will it call people for me?</summary>
+        <p>It answers calls and texts people back who called you. It does not make cold calls — those have strict legal rules, and we keep you on the safe side.</p>
+      </details>
+      <details class="faq">
+        <summary>What about my customers' private information?</summary>
+        <p>We use established platforms with clear privacy terms, only collect what's needed to book the job, and never ask for card numbers over the phone.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section cta" id="contact">
+    <div class="wrap narrow center">
+      <h2>Free missed-call check</h2>
+      <p class="section-intro">We'll call your business after hours, just like a customer would, and send you a short recording of what they hear — plus an honest estimate of what it's costing you. No pressure, whether or not you work with us.</p>
+      <a class="btn btn-light btn-large" href="mailto:caiatrid@gmail.com?subject=Free%20missed-call%20check">Get my free check</a>
+      <p class="cta-sub">Or email <a href="mailto:caiatrid@gmail.com">caiatrid@gmail.com</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <p><strong>Main Street AI</strong> — AI call answering and follow-up for local service businesses.</p>
+      <p>© <span id="year"></span> Main Street AI</p>
+    </div>
+    <ol class="sources" id="sources">
+      <li>Invoca, home-services call data.</li>
+      <li>Blazeo 2026 benchmark of 573 service businesses.</li>
+    </ol>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
