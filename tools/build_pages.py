@@ -8,7 +8,7 @@ import json, os, html
 from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE = "https://iatridisdesign.github.io/main-street-ai/"
+BASE = "https://dudeitsjustai.com/"
 EMAIL = "caiatrid@gmail.com"
 e = html.escape
 

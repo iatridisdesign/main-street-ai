@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://iatridisdesign.github.io/main-street-ai/sitemap.xml
+Sitemap: https://dudeitsjustai.com/sitemap.xml
