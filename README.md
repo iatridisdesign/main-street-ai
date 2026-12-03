@@ -1,9 +1,14 @@
 # Main Street AI
 
-Simple static website for an AI call-answering and follow-up service for small home-service businesses.
+Static bilingual website (English + Spanish) for an AI call-answering and follow-up service for small home-service businesses.
 
-- `index.html` — page content
+- `index.html`, `es/index.html` — home pages (edited by hand; keep them in sync)
+- `hvac/`, `plumbing/`, `roofing/`, `es/hvac/`, `es/plomeria/`, `es/techos/` — industry pages, **generated**
+- `tools/build_pages.py` — edit industry page text here, then run `python3 tools/build_pages.py`
+- `app.js` — industry examples, time calculator, missed-call calculator
+- `i18n-es.js` — Spanish text for `app.js` (loaded only on Spanish pages)
 - `styles.css` — design
-- `app.js` — industry examples, time calculator and missed-call money calculator
 
-No build step. Open `index.html` or serve the folder with any static server. Hosted on GitHub Pages.
+Language: a visitor's saved EN/ES choice wins. Otherwise, browsers whose first language is Spanish are sent from an English page to its Spanish version. Pages link to each other with `hreflang`.
+
+No build step for hosting. Hosted on GitHub Pages.

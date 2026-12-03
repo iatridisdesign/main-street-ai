@@ -1,11 +1,27 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-alt="es/">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AI Answering Service for Plumbers, HVAC &amp; Roofers | Main Street AI</title>
   <meta name="description" content="AI answering service for plumbers, HVAC and roofers. Every call answered 24/7, missed calls texted back in a minute, jobs booked for you.">
   <link rel="canonical" href="https://iatridisdesign.github.io/main-street-ai/">
+  <link rel="alternate" hreflang="en" href="https://iatridisdesign.github.io/main-street-ai/">
+  <link rel="alternate" hreflang="es" href="https://iatridisdesign.github.io/main-street-ai/es/">
+  <link rel="alternate" hreflang="x-default" href="https://iatridisdesign.github.io/main-street-ai/">
+  <script>
+  /* Language: a saved choice wins; otherwise Spanish-first browsers are sent to the Spanish page. */
+  (function () { try {
+    var h = document.documentElement, cur = h.lang.slice(0, 2), alt = h.getAttribute("data-alt"), want = null;
+    if (!alt) return;
+    try { want = localStorage.getItem("msai-lang"); } catch (e) {}
+    if (!want && cur === "en" && !/bot|crawl|spider|slurp|preview/i.test(navigator.userAgent)) {
+      var l = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+      if (/^es\b/i.test(l)) want = "es";
+    }
+    if (want && want !== cur) location.replace(alt + location.hash);
+  } catch (e) {} })();
+  </script>
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#235347">
 
@@ -20,6 +36,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Main Street AI: Never miss another call">
   <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_US">
   <meta name="twitter:card" content="summary_large_image">
 
   <!-- Structured data: business, offers and FAQ -->
@@ -36,6 +53,7 @@
         "image": "https://iatridisdesign.github.io/main-street-ai/og-image.png",
         "description": "AI call answering, missed-call text-back and job booking for small home-service businesses such as plumbers, HVAC companies and roofers.",
         "areaServed": { "@type": "Country", "name": "United States" },
+        "availableLanguage": ["English", "Spanish"],
         "knowsAbout": ["AI answering service", "Missed call text back", "AI receptionist", "Home services lead response"],
         "makesOffer": [
           { "@type": "Offer", "name": "Answer & Text-Back", "price": "297", "priceCurrency": "USD",
@@ -58,6 +76,8 @@
             "acceptedAnswer": { "@type": "Answer", "text": "If that's all you need, use it. What we add is setting it up properly for your business, connecting it to your calendar and follow-ups, testing it, watching the results every week, and fixing things when they're not right." } },
           { "@type": "Question", "name": "Will my customers know they're talking to AI?",
             "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every call starts by saying it's an AI assistant and that the call may be recorded. Anyone who wants a person can ask, and the assistant takes a message or forwards the call." } },
+          { "@type": "Question", "name": "Does it answer in Spanish?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. It answers in English or Spanish, whichever the caller speaks, and sends you the summary in the language you prefer." } },
           { "@type": "Question", "name": "I'm not a tech person. Can I really use this?",
             "acceptedAnswer": { "@type": "Answer", "text": "Yes. We do all the setup. You get a text when a job is booked and a short report each week." } },
           { "@type": "Question", "name": "What if the AI gets something wrong?",
@@ -85,7 +105,6 @@
       <span class="brand-mark" aria-hidden="true">M</span>
       <span>Main Street AI</span>
     </a>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
     <nav id="nav-links" class="nav-links">
       <a href="#industries">Industries</a>
       <a href="#money-calc">Calculators</a>
@@ -93,6 +112,11 @@
       <a href="#faq">Questions</a>
       <a href="#contact" class="btn btn-small">Free missed-call check</a>
     </nav>
+    <div class="lang-switch" role="group" aria-label="Language / Idioma">
+      <a href="./" hreflang="en" lang="en" aria-current="page">EN</a>
+      <a href="es/" hreflang="es" lang="es">ES</a>
+    </div>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
   </div>
 </header>
 
@@ -114,6 +138,7 @@
         <p class="hero-card-title">What we set up for you</p>
         <ul class="checklist">
           <li>Every call answered, day or night, in a friendly voice</li>
+          <li>Answers in English or Spanish, whichever the caller speaks</li>
           <li>Missed calls texted back in under 60 seconds</li>
           <li>Jobs booked into the calendar or software you already use</li>
           <li>Emergencies sent straight to your phone</li>
@@ -346,6 +371,10 @@
       <details class="faq">
         <summary>Will my customers know they're talking to AI?</summary>
         <p>Yes. Every call starts by saying it's an AI assistant and that the call may be recorded. That's the law in many states, and customers trust it more when you're upfront. Anyone who wants a person can ask, and the assistant takes a message or forwards the call.</p>
+      </details>
+      <details class="faq">
+        <summary>Does it answer in Spanish?</summary>
+        <p>Yes. It answers in English or Spanish, whichever the caller speaks, and sends you the summary in the language you prefer. <a href="es/" hreflang="es" lang="es">Esta página también está en español.</a></p>
       </details>
       <details class="faq">
         <summary>I'm not a “tech person.” Can I really use this?</summary>

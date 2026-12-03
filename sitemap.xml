@@ -1,7 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://iatridisdesign.github.io/main-street-ai/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://iatridisdesign.github.io/main-street-ai/hvac/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://iatridisdesign.github.io/main-street-ai/plumbing/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://iatridisdesign.github.io/main-street-ai/roofing/</loc><lastmod>2026-12-02</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://iatridisdesign.github.io/main-street-ai/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iatridisdesign.github.io/main-street-ai/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iatridisdesign.github.io/main-street-ai/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iatridisdesign.github.io/main-street-ai/"/>
+  </url>
+  <url>
+    <loc>https://iatridisdesign.github.io/main-street-ai/es/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iatridisdesign.github.io/main-street-ai/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iatridisdesign.github.io/main-street-ai/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iatridisdesign.github.io/main-street-ai/"/>
+  </url>
+  <url>
+    <loc>https://iatridisdesign.github.io/main-street-ai/hvac/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iatridisdesign.github.io/main-street-ai/hvac/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iatridisdesign.github.io/main-street-ai/es/hvac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iatridisdesign.github.io/main-street-ai/hvac/"/>
+  </url>
+  <url>
+    <loc>https://iatridisdesign.github.io/main-street-ai/es/hvac/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iatridisdesign.github.io/main-street-ai/hvac/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iatridisdesign.github.io/main-street-ai/es/hvac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iatridisdesign.github.io/main-street-ai/hvac/"/>
+  </url>
+  <url>
+    <loc>https://iatridisdesign.github.io/main-street-ai/plumbing/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iatridisdesign.github.io/main-street-ai/plumbing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iatridisdesign.github.io/main-street-ai/es/plomeria/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iatridisdesign.github.io/main-street-ai/plumbing/"/>
+  </url>
+  <url>
+    <loc>https://iatridisdesign.github.io/main-street-ai/es/plomeria/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iatridisdesign.github.io/main-street-ai/plumbing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iatridisdesign.github.io/main-street-ai/es/plomeria/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iatridisdesign.github.io/main-street-ai/plumbing/"/>
+  </url>
+  <url>
+    <loc>https://iatridisdesign.github.io/main-street-ai/roofing/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iatridisdesign.github.io/main-street-ai/roofing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iatridisdesign.github.io/main-street-ai/es/techos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iatridisdesign.github.io/main-street-ai/roofing/"/>
+  </url>
+  <url>
+    <loc>https://iatridisdesign.github.io/main-street-ai/es/techos/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://iatridisdesign.github.io/main-street-ai/roofing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://iatridisdesign.github.io/main-street-ai/es/techos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iatridisdesign.github.io/main-street-ai/roofing/"/>
+  </url>
 </urlset>

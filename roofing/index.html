@@ -1,11 +1,25 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-alt="../es/techos/">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AI Answering Service for Roofers | Main Street AI</title>
   <meta name="description" content="AI answering service for roofing companies. Storm-surge calls answered 24/7, missed calls texted back in a minute, inspections booked for you.">
   <link rel="canonical" href="https://iatridisdesign.github.io/main-street-ai/roofing/">
+  <link rel="alternate" hreflang="en" href="https://iatridisdesign.github.io/main-street-ai/roofing/">
+  <link rel="alternate" hreflang="es" href="https://iatridisdesign.github.io/main-street-ai/es/techos/">
+  <link rel="alternate" hreflang="x-default" href="https://iatridisdesign.github.io/main-street-ai/roofing/">
+  <script>
+  (function () { try {
+    var h = document.documentElement, cur = h.lang.slice(0, 2), alt = h.getAttribute("data-alt"), want = null;
+    try { want = localStorage.getItem("msai-lang"); } catch (e) {}
+    if (!want && cur === "en" && !/bot|crawl|spider|slurp|preview/i.test(navigator.userAgent)) {
+      var l = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+      if (/^es\b/i.test(l)) want = "es";
+    }
+    if (want && want !== cur) location.replace(alt + location.hash);
+  } catch (e) {} })();
+  </script>
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#235347">
   <meta property="og:type" content="website">
@@ -17,6 +31,7 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_US">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
 {
@@ -25,10 +40,11 @@
     {
       "@type": "Service",
       "@id": "https://iatridisdesign.github.io/main-street-ai/roofing/#service",
-      "name": "AI answering service for Roofing businesses",
+      "name": "AI answering service for roofing businesses",
       "serviceType": "AI answering service",
       "url": "https://iatridisdesign.github.io/main-street-ai/roofing/",
       "description": "AI answering service for roofing companies. Storm-surge calls answered 24/7, missed calls texted back in a minute, inspections booked for you.",
+      "inLanguage": "en",
       "provider": {
         "@id": "https://iatridisdesign.github.io/main-street-ai/#business"
       },
@@ -36,6 +52,10 @@
         "@type": "Country",
         "name": "United States"
       },
+      "availableLanguage": [
+        "English",
+        "Spanish"
+      ],
       "offers": [
         {
           "@type": "Offer",
@@ -51,6 +71,7 @@
     },
     {
       "@type": "FAQPage",
+      "inLanguage": "en",
       "mainEntity": [
         {
           "@type": "Question",
@@ -112,7 +133,6 @@
       <span class="brand-mark" aria-hidden="true">M</span>
       <span>Main Street AI</span>
     </a>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
     <nav id="nav-links" class="nav-links">
       <a href="../#industries">Industries</a>
       <a href="#money-calc">Calculator</a>
@@ -120,6 +140,11 @@
       <a href="#faq">Questions</a>
       <a href="#contact" class="btn btn-small">Free missed-call check</a>
     </nav>
+    <div class="lang-switch" role="group" aria-label="Language / Idioma">
+      <a href="./" hreflang="en" lang="en" aria-current="page">EN</a>
+      <a href="../es/techos/" hreflang="es" lang="es">ES</a>
+    </div>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
   </div>
 </header>
 
@@ -138,7 +163,7 @@
             <a href="#contact" class="btn btn-ghost">Get a free missed-call check</a>
           </div>
         </div>
-        <aside class="hero-card call-sample" aria-label="Example call">
+        <aside class="hero-card call-sample" aria-label="What a call sounds like">
           <p class="hero-card-title">What a call sounds like</p>
           <div class="bubble bubble-ai"><span class="bubble-who">AI assistant</span>Thanks for calling Acme Roofing. I&#x27;m the company&#x27;s AI assistant, and this call may be recorded. How can I help?</div>
           <div class="bubble bubble-caller"><span class="bubble-who">Caller</span>The hail last night took shingles off my roof. I think I need someone to look at it.</div>
@@ -155,7 +180,7 @@
     <div class="wrap stats-grid">
       <div class="big-stat"><strong>27%</strong><span>of calls to home-service businesses go unanswered<sup><a href="#sources">1</a></sup></span></div>
       <div class="big-stat"><strong>&lt; 3%</strong><span>of callers sent to voicemail actually leave a message<sup><a href="#sources">1</a></sup></span></div>
-      <div class="big-stat"><strong>74%</strong><span>of service businesses don't reply to new leads within 5 minutes<sup><a href="#sources">2</a></sup></span></div>
+      <div class="big-stat"><strong>74%</strong><span>of service businesses don&#x27;t reply to new leads within 5 minutes<sup><a href="#sources">2</a></sup></span></div>
     </div>
   </section>
 
@@ -174,7 +199,7 @@
     <div class="wrap narrow">
       <h2>What your AI answering service does</h2>
       <ul class="checklist checklist-lg">
-          <li>Answers every call 24/7, even when 50 people call the morning after a storm</li>
+          <li>Answers every call 24/7, in English or Spanish, even when 50 people call the morning after a storm</li>
           <li>Collects the address, type of damage and whether there&#x27;s an insurance claim</li>
           <li>Sends active leaks straight to your phone</li>
           <li>Books inspections into your calendar and sends reminders</li>
@@ -290,7 +315,7 @@
     <div class="wrap narrow center">
       <h2>Free missed-call check</h2>
       <p class="section-intro">We'll call your business after hours, just like a customer would, and send you a short recording of what they hear, plus an honest estimate of what it's costing you. No pressure.</p>
-      <a class="btn btn-light btn-large" href="mailto:caiatrid@gmail.com?subject=Free%20missed-call%20check%20(Roofing)">Get my free check</a>
+      <a class="btn btn-light btn-large" href="mailto:caiatrid@gmail.com?subject=Free%20missed-call%20check%20%28Roofing%29">Get my free check</a>
       <p class="cta-sub">Or email <a href="mailto:caiatrid@gmail.com">caiatrid@gmail.com</a></p>
     </div>
   </section>

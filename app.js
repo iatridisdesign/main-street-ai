@@ -1,8 +1,18 @@
+// Text used by the script. Spanish pages load i18n-es.js first, which sets window.ES_DATA.
+const L = (window.ES_DATA && window.ES_DATA.t) || {
+  whereHelps: n => `Where AI helps ${n.toLowerCase()}`,
+  example: "Example story", used: "What they used:",
+  task: "Task", hoursWeek: "Hours / week", taskName: "Task name",
+  hoursAria: "Hours per week for this task", pctAria: "Share that can be automated", remove: "Remove task",
+  hours: " hours", days: " full workdays a year",
+  underMonth: "under a month", month: " month", months: " months", noPayoff: "doesn't pay off yet"
+};
+
 const fmt = (n, d = 0) => n.toLocaleString("en-US", { maximumFractionDigits: d, minimumFractionDigits: d });
 const num = el => Math.max(0, parseFloat(el.value) || 0);
 
 /* ---------- Industry examples ---------- */
-const INDUSTRIES = [
+let INDUSTRIES = [
   {
     id: "restaurants", icon: "🍽️", name: "Restaurants & cafés",
     tasks: [
@@ -140,6 +150,7 @@ const INDUSTRIES = [
     }
   }
 ];
+if (window.ES_DATA) INDUSTRIES = window.ES_DATA.industries;
 
 // Show the core market (home services) first
 INDUSTRIES.unshift(...INDUSTRIES.splice(INDUSTRIES.findIndex(i => i.id === "home-services"), 1));
@@ -157,18 +168,18 @@ function renderIndustry(id) {
   const s = ind.story;
   panelEl.innerHTML = `
     <div class="panel-card">
-      <h3>Where AI helps ${ind.name.toLowerCase()}</h3>
+      <h3>${L.whereHelps(ind.name)}</h3>
       <ul class="checklist">${ind.tasks.map(t => `<li>${t}</li>`).join("")}</ul>
     </div>
     <article class="panel-card story">
-      <span class="story-tag">Example story</span>
+      <span class="story-tag">${L.example}</span>
       <h3>${s.title}</h3>
       <p class="story-who">${s.who}</p>
       <p>${s.body}</p>
       <div class="story-stats">
         ${s.stats.map(([n, l]) => `<div class="stat"><strong>${n}</strong><span>${l}</span></div>`).join("")}
       </div>
-      <p class="tools-used"><strong>What they used:</strong> ${s.tools}</p>
+      <p class="tools-used"><strong>${L.used}</strong> ${s.tools}</p>
     </article>`;
 }
 
@@ -194,7 +205,7 @@ renderIndustry(INDUSTRIES[0].id);
 
 /* ---------- Time calculator ---------- */
 // pct = typical share of the task AI tools can handle
-const TASK_PRESETS = [
+let TASK_PRESETS = [
   { name: "Answering emails & messages", hours: 5, pct: 50 },
   { name: "Scheduling & appointment reminders", hours: 3, pct: 75 },
   { name: "Invoicing & payment follow-ups", hours: 2, pct: 60 },
@@ -206,6 +217,7 @@ const TASK_PRESETS = [
   { name: "Reports & bookkeeping prep", hours: 2, pct: 50 },
   { name: "Other task", hours: 1, pct: 30 }
 ];
+if (window.ES_DATA) TASK_PRESETS = window.ES_DATA.tasks;
 const STARTING_TASKS = [0, 1, 2, 3];
 
 const taskList = document.getElementById("task-list");
@@ -227,18 +239,18 @@ function addTask(preset) {
   row.className = "task-row";
   row.innerHTML = `
     <div class="task-name">
-      <label class="mobile-label" for="tn${id}">Task</label>
-      <input type="text" id="tn${id}" value="${preset.name}" aria-label="Task name">
+      <label class="mobile-label" for="tn${id}">${L.task}</label>
+      <input type="text" id="tn${id}" value="${preset.name}" aria-label="${L.taskName}">
     </div>
     <div class="task-hours">
-      <label class="mobile-label" for="th${id}">Hours / week</label>
-      <input type="number" id="th${id}" min="0" max="80" step="0.5" value="${preset.hours}" inputmode="decimal" aria-label="Hours per week for this task">
+      <label class="mobile-label" for="th${id}">${L.hoursWeek}</label>
+      <input type="number" id="th${id}" min="0" max="80" step="0.5" value="${preset.hours}" inputmode="decimal" aria-label="${L.hoursAria}">
     </div>
     <div class="task-pct">
-      <input type="range" id="tp${id}" min="0" max="100" step="5" value="${preset.pct}" aria-label="Share that can be automated">
+      <input type="range" id="tp${id}" min="0" max="100" step="5" value="${preset.pct}" aria-label="${L.pctAria}">
       <output for="tp${id}">${preset.pct}%</output>
     </div>
-    <button type="button" class="task-remove" aria-label="Remove task">×</button>`;
+    <button type="button" class="task-remove" aria-label="${L.remove}">×</button>`;
   row.querySelector("input[type=range]").addEventListener("input", e => {
     row.querySelector("output").textContent = e.target.value + "%";
   });
@@ -260,9 +272,9 @@ function calcTime() {
   weeklyHoursSaved = saved;
   const year = saved * 48; // ~48 working weeks
   document.getElementById("t-week").textContent = fmt(saved, saved < 10 ? 1 : 0);
-  document.getElementById("t-month").textContent = fmt(saved * 4.33) + " hours";
-  document.getElementById("t-year").textContent = fmt(year) + " hours";
-  document.getElementById("t-days").textContent = fmt(year / 8) + " full workdays a year";
+  document.getElementById("t-month").textContent = fmt(saved * 4.33) + L.hours;
+  document.getElementById("t-year").textContent = fmt(year) + L.hours;
+  document.getElementById("t-days").textContent = fmt(year / 8) + L.days;
 }
 
 if (taskList) {
@@ -307,9 +319,9 @@ function calcMoney() {
   let payback = "—";
   if (monthlyGain > 0) {
     const months = setup / monthlyGain;
-    payback = months < 1 ? "under a month" : fmt(Math.ceil(months)) + (Math.ceil(months) === 1 ? " month" : " months");
+    payback = months < 1 ? L.underMonth : fmt(Math.ceil(months)) + (Math.ceil(months) === 1 ? L.month : L.months);
   } else if (timeValue + revenue > 0 || tools > 0) {
-    payback = "doesn't pay off yet";
+    payback = L.noPayoff;
   }
   document.getElementById("m-payback").textContent = payback;
 }
@@ -334,3 +346,8 @@ toggle.addEventListener("click", () => {
 links.addEventListener("click", e => {
   if (e.target.tagName === "A") { links.classList.remove("open"); toggle.setAttribute("aria-expanded", false); }
 });
+
+// Remember an explicit language choice so we don't auto-switch it again.
+document.querySelectorAll(".lang-switch a").forEach(a => a.addEventListener("click", () => {
+  try { localStorage.setItem("msai-lang", a.getAttribute("hreflang")); } catch (e) {}
+}));
