@@ -2,98 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://dudeitsjustai.com/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/"/>
   </url>
   <url>
     <loc>https://dudeitsjustai.com/es/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/"/>
   </url>
   <url>
-    <loc>https://dudeitsjustai.com/hvac/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/hvac/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/hvac/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/hvac/"/>
-  </url>
-  <url>
-    <loc>https://dudeitsjustai.com/es/hvac/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/hvac/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/hvac/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/hvac/"/>
-  </url>
-  <url>
-    <loc>https://dudeitsjustai.com/plumbing/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/plumbing/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/plomeria/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/plumbing/"/>
-  </url>
-  <url>
-    <loc>https://dudeitsjustai.com/es/plomeria/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/plumbing/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/plomeria/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/plumbing/"/>
-  </url>
-  <url>
-    <loc>https://dudeitsjustai.com/roofing/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/roofing/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/techos/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/roofing/"/>
-  </url>
-  <url>
-    <loc>https://dudeitsjustai.com/es/techos/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/roofing/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/techos/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/roofing/"/>
-  </url>
-  <url>
-    <loc>https://dudeitsjustai.com/auto-repair/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/auto-repair/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/taller-mecanico/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/auto-repair/"/>
-  </url>
-  <url>
-    <loc>https://dudeitsjustai.com/es/taller-mecanico/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/auto-repair/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/taller-mecanico/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/auto-repair/"/>
-  </url>
-  <url>
     <loc>https://dudeitsjustai.com/privacy/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/privacidad/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/privacy/"/>
   </url>
   <url>
     <loc>https://dudeitsjustai.com/es/privacidad/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/privacidad/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/privacy/"/>
   </url>
   <url>
     <loc>https://dudeitsjustai.com/terms/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/terms/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/terminos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/terms/"/>
   </url>
   <url>
     <loc>https://dudeitsjustai.com/es/terminos/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/terms/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/terminos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/terms/"/>

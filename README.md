@@ -1,15 +1,11 @@
 # Dude, It's Just AI
 
-Static bilingual website (English + Spanish) for an AI call-answering and follow-up service for small home-service businesses.
+One-page bilingual (English + Spanish) site for an AI and automation service for independent auto repair shops.
 
-- `index.html`, `es/index.html` — home pages (edited by hand; keep them in sync)
-- `hvac/`, `plumbing/`, `roofing/`, `auto-repair/` and their `es/` versions (`es/hvac/`, `es/plomeria/`, `es/techos/`, `es/taller-mecanico/`) — industry pages, **generated**
-- `tools/build_pages.py` — edit industry page text here, then run `python3 tools/build_pages.py`
-- `privacy/`, `terms/`, `es/privacidad/`, `es/terminos/` — **generated** by `tools/build_legal.py` (drafts; have them reviewed)
-- `app.js` — industry examples, time calculator, missed-call calculator
-- `i18n-es.js` — Spanish text for `app.js` (loaded only on Spanish pages)
-- `styles.css` — design
+- `tools/build_site.py` — **edit the home page here** (text in both languages and your founder details), then run `python3 tools/build_site.py`. It writes `index.html` and `es/index.html`.
+- `tools/build_legal.py` — privacy policy and terms (drafts; have them reviewed). Writes `privacy/`, `terms/`, `es/privacidad/`, `es/terminos/`.
+- `styles.css`, `site.js` — design and small page script.
+- `founder.jpg` — your photo (add it, then set `"photo": "founder.jpg"` in `tools/build_site.py`).
+- Old industry pages (`hvac/`, `plumbing/`, `roofing/`, `auto-repair/` and their Spanish versions) now redirect to the home page. The previous contractors site is saved in the git tag `v1-contractors`.
 
-Language: a visitor's saved EN/ES choice wins. Otherwise, browsers whose first language is Spanish are sent from an English page to its Spanish version. Pages link to each other with `hreflang`.
-
-No build step for hosting. Hosted on GitHub Pages.
+Language: a saved EN/ES choice wins; otherwise Spanish-first browsers are sent to `/es/`. Hosted on GitHub Pages at dudeitsjustai.com.
