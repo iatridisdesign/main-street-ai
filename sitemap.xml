@@ -2,42 +2,98 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://dudeitsjustai.com/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/"/>
   </url>
   <url>
     <loc>https://dudeitsjustai.com/es/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/"/>
   </url>
   <url>
+    <loc>https://dudeitsjustai.com/guides/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://dudeitsjustai.com/es/guias/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://dudeitsjustai.com/guides/declined-repair-follow-up/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/guides/declined-repair-follow-up/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/guias/seguimiento-reparaciones-rechazadas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/guides/declined-repair-follow-up/"/>
+  </url>
+  <url>
+    <loc>https://dudeitsjustai.com/es/guias/seguimiento-reparaciones-rechazadas/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/guides/declined-repair-follow-up/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/guias/seguimiento-reparaciones-rechazadas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/guides/declined-repair-follow-up/"/>
+  </url>
+  <url>
+    <loc>https://dudeitsjustai.com/guides/ai-phone-answering-auto-repair-shop/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/guides/ai-phone-answering-auto-repair-shop/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/guias/contestador-ia-taller-mecanico/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/guides/ai-phone-answering-auto-repair-shop/"/>
+  </url>
+  <url>
+    <loc>https://dudeitsjustai.com/es/guias/contestador-ia-taller-mecanico/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/guides/ai-phone-answering-auto-repair-shop/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/guias/contestador-ia-taller-mecanico/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/guides/ai-phone-answering-auto-repair-shop/"/>
+  </url>
+  <url>
+    <loc>https://dudeitsjustai.com/guides/more-google-reviews-auto-repair-shop/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/guides/more-google-reviews-auto-repair-shop/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/guias/resenas-google-taller-mecanico/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/guides/more-google-reviews-auto-repair-shop/"/>
+  </url>
+  <url>
+    <loc>https://dudeitsjustai.com/es/guias/resenas-google-taller-mecanico/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/guides/more-google-reviews-auto-repair-shop/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/guias/resenas-google-taller-mecanico/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/guides/more-google-reviews-auto-repair-shop/"/>
+  </url>
+  <url>
     <loc>https://dudeitsjustai.com/privacy/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/privacidad/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/privacy/"/>
   </url>
   <url>
     <loc>https://dudeitsjustai.com/es/privacidad/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/privacidad/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/privacy/"/>
   </url>
   <url>
     <loc>https://dudeitsjustai.com/terms/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/terms/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/terminos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/terms/"/>
   </url>
   <url>
     <loc>https://dudeitsjustai.com/es/terminos/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dudeitsjustai.com/terms/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dudeitsjustai.com/es/terminos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dudeitsjustai.com/terms/"/>

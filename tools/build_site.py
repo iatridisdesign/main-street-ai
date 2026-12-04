@@ -4,7 +4,9 @@ Run from the repo root:  python3 tools/build_site.py
 Edit the FOUNDER details and the text below, then re-run. Both languages share one layout,
 so they always stay in sync.
 """
-import json, os, html
+import json, os, html, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from build_guides import GUIDES
 from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -14,27 +16,43 @@ EMAIL = "caiatrid@gmail.com"
 # ---------------------------------------------------------------- about you
 # Fill these in. Anything left as None shows a dashed placeholder box, so don't publish until they're set.
 FOUNDER = {
-    "name": None,          # e.g. "Chris"
-    "city": None,          # e.g. "San Antonio, TX"
-    "photo": None,         # e.g. "founder.jpg" (put the file in the repo root, square, at least 800x800)
-    "phone": None,         # US number you answer, e.g. "+1 210 555 0100"
-    "whatsapp": None,      # WhatsApp number in international format, digits only, e.g. "12105550100"
-    "bio": {"en": None, "es": None},   # 2 to 4 short sentences each, in first person
+    "name": "Chris Iatridis",
+    "city": "New Bern, North Carolina",
+    "photo": "founder.jpg",  # square, at least 800x800, in the repo root
+    "phone": None,         # US number you answer, e.g. "+1 252 555 0100" (adds a Call button)
+    "whatsapp": None,      # WhatsApp number, digits only, e.g. "12525550100" (adds a WhatsApp button)
+    # One string per paragraph, first person.
+    "bio": {
+        "en": [
+            "I'm from North Carolina. After the 2008 financial crisis, my dad was changing brakes, and my brother and I were his marketing team: we told our school friends and their parents, and the work came in by word of mouth. That's where I first saw what a small shop is up against, and how much one more customer matters.",
+            "Since then I've worked in the software industry and lived in Argentina, Uruguay and Mexico. Along the way I picked up people skills, Spanish, and a habit of asking questions until I understand the real problem, not just the first one you mention.",
+            "Now I'm bringing that home. I'll go out of my way to give you great service and find a fix for every problem, so you can focus on the cars.",
+        ],
+        "es": [
+            "Soy de Carolina del Norte. Después de la crisis financiera de 2008, mi papá cambiaba frenos, y mi hermano y yo éramos su equipo de publicidad: les contábamos a nuestros amigos de la escuela y a sus papás, y el trabajo llegaba de boca en boca. Ahí vi por primera vez lo difícil que es sacar adelante un taller pequeño, y lo mucho que vale un cliente más.",
+            "Después trabajé en la industria del software y viví en Argentina, Uruguay y México. En el camino aprendí a tratar con la gente, aprendí español y me quedó la costumbre de preguntar hasta entender el problema de fondo, no solo el primero que usted menciona.",
+            "Ahora traigo todo eso a casa. Voy a hacer lo necesario para darle un gran servicio y encontrar solución a cada problema, para que usted se enfoque en los carros.",
+        ],
+    },
 }
+
+# Towns I serve. Order matters: closest first. Anywhere in NC outside the Raleigh metro is fine.
+TOWNS = ["New Bern", "Havelock", "Jacksonville", "Kinston", "Morehead City", "Beaufort", "Greenville",
+         "Washington", "Goldsboro", "Wilson", "Rocky Mount", "Wilmington"]
 
 e = html.escape
 
 T = {
 "en": {
   "locale": "en_US", "og_image": "og-image.png", "home": "./", "up": "",
-  "title": "AI &amp; Automation for Auto Repair Shops | Dude, It's Just AI",
-  "desc": "I help independent auto repair shops use AI for calls, follow-ups, reminders, reviews and paperwork, in English and Spanish. Starts with a free shop visit.",
-  "og_title": "AI and automation for auto repair shops, set up by someone who learns your shop first",
-  "nav": [("#services", "What I set up"), ("#how", "How it works"), ("#about", "About me"), ("#pricing", "Pricing")],
+  "title": "AI &amp; Automation for Auto Repair Shops in Eastern NC | Dude, It's Just AI",
+  "desc": "From New Bern, I help independent auto repair shops across eastern North Carolina use AI for calls, follow-ups, reminders, reviews and paperwork, in English and Spanish.",
+  "og_title": "AI and automation for North Carolina auto repair shops, set up by someone who learns your shop first",
+  "nav": [("#services", "What I set up"), ("#about", "About me"), ("#pricing", "Pricing"), ("guides/", "Guides")],
   "nav_cta": "Book a shop visit", "menu": "Menu",
-  "eyebrow": "AI and automation for independent auto repair shops",
+  "eyebrow": "AI and automation for auto repair shops in eastern North Carolina",
   "h1": "More time on cars. Less time on the phone and paperwork.",
-  "lead": "I help independent shops put AI and simple automation to work on the jobs that eat your day: status calls, declined-work follow-up, reminders, reviews and back-office busywork. In English and Spanish. And I start by spending time in your shop, not by selling you software.",
+  "lead": "I'm based in New Bern and I help independent shops across eastern North Carolina put AI and simple automation to work on the jobs that eat your day: status calls, declined-work follow-up, reminders, reviews and back-office busywork. In English and Spanish. And I start by spending time in your shop, not by selling you software.",
   "cta1": "Book a free shop visit", "cta2": "See what I set up",
   "card_hi": "Hi, I'm {name}.", "card_hi_none": "Hi, I'm [your name].",
   "card_line": "I set it up, I watch it every week, and I answer my phone.",
@@ -64,9 +82,12 @@ T = {
   ],
   "about_h2": "Who's behind this",
   "about_honest": "I'm not a mechanic, and I won't pretend to be. What I know is phones, follow-up and making software actually work for the people using it. That's why I start in your shop: I learn how you work before I touch anything.",
-  "about_points": ["I answer my phone", "Hablo español", "Month-to-month, no long contracts", "Nothing goes live without your OK"],
+  "about_points": ["From North Carolina, based in New Bern", "I answer my phone", "Hablo español", "Month-to-month, no long contracts", "Nothing goes live without your OK"],
   "ph_photo": "Your photo", "ph_name": "Your name", "ph_city": "Your city", "ph_bio": "Your story: 2 to 4 short sentences about you, your background and why you do this.",
   "based_in": "Based in {city}",
+  "area_h2": "Shops I work with",
+  "area_text": "I'm based in New Bern and drive to independent shops across eastern North Carolina, mostly in smaller towns outside the Raleigh area. Somewhere else in the state? Ask. If it's too far for a day visit, we start on a video call.",
+  "guides_h2": "Free guides for shop owners", "guides_intro": "Useful whether or not you ever hire me.", "guides_all": "All guides →", "guides_dir": "guides/",
   "pricing_h2": "Simple pricing",
   "prices": [
     ("Shop visit", "Free", "A day in your shop and a written plan. Yours to keep, even if you don't hire me."),
@@ -77,6 +98,7 @@ T = {
   "faq_h2": "Questions shop owners ask",
   "faqs": [
     ("Are you a mechanic?", "No, and I won't pretend to be. I know phones, follow-up and software. That's why I spend a day in your shop first, and nothing goes live until you've seen it and said yes."),
+    ("Where do you work?", "I'm based in New Bern and work with shops in towns across eastern North Carolina, like Havelock, Jacksonville, Kinston, Greenville, Goldsboro, Morehead City and Wilmington. Somewhere else in North Carolina? Ask. If it's too far for a day visit, we start on a video call."),
     ("Do I need to buy new software?", "Usually not. I start with what you already pay for, like Tekmetric, Shopmonkey or Mitchell 1, and set up the parts you haven't had time to. I only add a tool when there's no way around it, and I'll tell you what it costs first."),
     ("Will my customers know they're talking to AI?", "Yes. Every call starts by saying it's an AI assistant and that the call may be recorded. Anyone who wants a person can ask, and the call goes to your advisor or becomes a message."),
     ("Does it work in Spanish?", "Yes. It answers and texts in English or Spanish, whichever the customer speaks. And you can talk to me in either one."),
@@ -86,19 +108,19 @@ T = {
   "contact_h2": "Book a free shop visit",
   "contact_text": "Tell me your shop's name and a good time. I'll come by, or we can start with a quick video call. No pressure, and the plan is yours either way.",
   "contact_btn": "Email me", "subject": "Shop visit", "call": "Call", "text_wa": "WhatsApp", "or_email": "Or email",
-  "footer_tag": "AI and automation for auto repair shops, in English and Spanish.",
+  "footer_tag": "AI and automation for auto repair shops in eastern North Carolina, in English and Spanish.",
   "privacy": ("privacy/", "Privacy"), "terms": ("terms/", "Terms"),
 },
 "es": {
   "locale": "es_US", "og_image": "og-image-es.png", "home": "./", "up": "../",
-  "title": "IA y automatización para talleres mecánicos | Dude, It's Just AI",
-  "desc": "Ayudo a talleres mecánicos a usar IA en llamadas, seguimientos, recordatorios, reseñas y papeleo, en inglés y español. Empieza con una visita gratis.",
-  "og_title": "IA y automatización para talleres mecánicos, de alguien que primero conoce su taller",
-  "nav": [("#services", "Lo que instalo"), ("#how", "Cómo funciona"), ("#about", "Quién soy"), ("#pricing", "Precios")],
+  "title": "IA y automatización para talleres mecánicos en Carolina del Norte | Dude, It's Just AI",
+  "desc": "Desde New Bern, ayudo a talleres mecánicos del este de Carolina del Norte a usar IA en llamadas, seguimientos, recordatorios, reseñas y papeleo, en inglés y español.",
+  "og_title": "IA y automatización para talleres mecánicos en Carolina del Norte, de alguien que primero conoce su taller",
+  "nav": [("#services", "Lo que instalo"), ("#about", "Quién soy"), ("#pricing", "Precios"), ("guias/", "Guías")],
   "nav_cta": "Pida una visita", "menu": "Menú",
-  "eyebrow": "IA y automatización para talleres mecánicos independientes",
+  "eyebrow": "IA y automatización para talleres mecánicos en el este de Carolina del Norte",
   "h1": "Más tiempo en los carros. Menos tiempo en el teléfono y el papeleo.",
-  "lead": "Ayudo a talleres independientes a poner la IA y la automatización a trabajar en lo que le come el día: llamadas de “¿ya está mi carro?”, seguimiento a trabajos no aprobados, recordatorios, reseñas y papeleo. En inglés y en español. Y empiezo pasando tiempo en su taller, no vendiéndole un programa.",
+  "lead": "Vivo en New Bern y ayudo a talleres independientes del este de Carolina del Norte a poner la IA y la automatización a trabajar en lo que le come el día: llamadas de “¿ya está mi carro?”, seguimiento a trabajos no aprobados, recordatorios, reseñas y papeleo. En inglés y en español. Y empiezo pasando tiempo en su taller, no vendiéndole un programa.",
   "cta1": "Pida una visita gratis", "cta2": "Vea lo que instalo",
   "card_hi": "Hola, soy {name}.", "card_hi_none": "Hola, soy [su nombre].",
   "card_line": "Yo lo instalo, lo reviso cada semana y contesto mi teléfono.",
@@ -128,9 +150,12 @@ T = {
   ],
   "about_h2": "Quién está detrás de esto",
   "about_honest": "No soy mecánico y no voy a fingir que lo soy. Lo que sé es de teléfonos, seguimiento y hacer que los programas de verdad le sirvan a quien los usa. Por eso empiezo en su taller: aprendo cómo trabaja usted antes de tocar algo.",
-  "about_points": ["Contesto mi teléfono", "I speak English too", "Mes a mes, sin contratos largos", "No se activa nada sin su aprobación"],
+  "about_points": ["De Carolina del Norte, vivo en New Bern", "Contesto mi teléfono", "I speak English too", "Mes a mes, sin contratos largos", "No se activa nada sin su aprobación"],
   "ph_photo": "Su foto", "ph_name": "Su nombre", "ph_city": "Su ciudad", "ph_bio": "Su historia: 2 a 4 frases cortas sobre usted, su experiencia y por qué hace esto.",
   "based_in": "Desde {city}",
+  "area_h2": "Dónde trabajo",
+  "area_text": "Vivo en New Bern y visito talleres independientes en todo el este de Carolina del Norte, sobre todo en pueblos fuera del área de Raleigh. ¿Está en otra parte del estado? Pregúnteme. Si queda muy lejos para una visita de un día, empezamos con una videollamada.",
+  "guides_h2": "Guías gratis para dueños de talleres", "guides_intro": "Le sirven me contrate o no.", "guides_all": "Todas las guías →", "guides_dir": "guias/",
   "pricing_h2": "Precios sencillos",
   "prices": [
     ("Visita al taller", "Gratis", "Un día en su taller y un plan por escrito. Es suyo, aunque no me contrate."),
@@ -141,6 +166,7 @@ T = {
   "faq_h2": "Preguntas de dueños de talleres",
   "faqs": [
     ("¿Usted es mecánico?", "No, y no voy a fingir que lo soy. Sé de teléfonos, seguimiento y sistemas. Por eso primero paso un día en su taller, y no se activa nada hasta que usted lo vea y diga que sí."),
+    ("¿Dónde trabaja?", "Vivo en New Bern y trabajo con talleres en pueblos del este de Carolina del Norte, como Havelock, Jacksonville, Kinston, Greenville, Goldsboro, Morehead City y Wilmington. ¿Está en otra parte de Carolina del Norte? Pregúnteme. Si queda muy lejos para una visita de un día, empezamos con una videollamada."),
     ("¿Tengo que comprar un programa nuevo?", "Normalmente no. Empiezo con lo que ya paga, como Tekmetric, Shopmonkey o Mitchell 1, y configuro lo que no ha tenido tiempo de configurar. Solo agrego una herramienta si no hay otra forma, y le digo antes cuánto cuesta."),
     ("¿Mis clientes van a saber que hablan con una IA?", "Sí. Cada llamada empieza diciendo que es un asistente con IA y que la llamada puede ser grabada. Quien quiera hablar con una persona puede pedirlo, y la llamada pasa a su asesor o queda como mensaje."),
     ("¿Funciona en español?", "Sí. Contesta y manda textos en inglés o en español, según el idioma del cliente. Y conmigo puede hablar en cualquiera de los dos."),
@@ -150,7 +176,7 @@ T = {
   "contact_h2": "Pida una visita gratis a su taller",
   "contact_text": "Dígame el nombre de su taller y una buena hora. Paso a verlo, o empezamos con una videollamada corta. Sin presión, y el plan es suyo de todas formas.",
   "contact_btn": "Escríbame", "subject": "Visita al taller", "call": "Llamar", "text_wa": "WhatsApp", "or_email": "O escriba a",
-  "footer_tag": "IA y automatización para talleres mecánicos, en inglés y en español.",
+  "footer_tag": "IA y automatización para talleres mecánicos en el este de Carolina del Norte, en inglés y en español.",
   "privacy": ("privacidad/", "Privacidad"), "terms": ("terminos/", "Términos"),
 },
 }
@@ -170,7 +196,7 @@ def page(lang):
     hi = t["card_hi"].format(name=name) if name else t["card_hi_none"]
     city_line = (f'<p class="founder-city">{e(t["based_in"].format(city=F["city"]))}</p>' if F["city"]
                  else f'<p class="founder-city">{ph(t["ph_city"])}</p>')
-    bio = (f'<p>{e(F["bio"][lang])}</p>' if F["bio"][lang] else f'<p>{ph(t["ph_bio"], "placeholder placeholder-block")}</p>')
+    bio = ("\n        ".join(f'<p>{e(x)}</p>' for x in F["bio"][lang]) if F["bio"][lang] else f'<p>{ph(t["ph_bio"], "placeholder placeholder-block")}</p>')
 
     contact_btns = []
     if F["phone"]:
@@ -186,13 +212,17 @@ def page(lang):
     points = "\n".join(f"          <li>{e(p)}</li>" for p in t["about_points"])
     prices = "\n".join(f'        <div class="price"><h3>{e(a)}</h3><p class="price-amount">{e(b)}</p><p>{c}</p></div>' for a, b, c in t["prices"])
     faqs = "\n".join(f'      <details class="faq">\n        <summary>{e(q)}</summary>\n        <p>{a.format(up=up)}</p>\n      </details>' for q, a in t["faqs"])
+    towns = "\n".join(f"        <li>{e(x)}</li>" for x in TOWNS)
+    guides = "\n".join(f'        <li class="guide-card"><h3><a href="{t["guides_dir"]}{g[lang]["slug"]}/">{e(g[lang]["title"])}</a></h3><p>{e(g[lang]["summary"])}</p></li>' for g in GUIDES)
     nav = "\n".join(f'      <a href="{h}">{e(l)}</a>' for h, l in t["nav"])
 
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "ProfessionalService", "@id": BASE + "#business", "name": "Dude, It's Just AI", "url": BASE,
          "email": EMAIL, "image": BASE + "og-image.png",
-         "description": "AI and automation for independent auto repair shops: call answering, status texts, declined-work follow-up, service reminders, reviews and back-office automation, in English and Spanish.",
-         "areaServed": {"@type": "Country", "name": "United States"}, "availableLanguage": ["English", "Spanish"],
+         "description": "AI and automation for independent auto repair shops in eastern North Carolina: call answering, status texts, declined-work follow-up, service reminders, reviews and back-office automation, in English and Spanish.",
+         "areaServed": [{"@type": "State", "name": "North Carolina"}] + [{"@type": "City", "name": f"{x}, NC"} for x in TOWNS],
+         "address": {"@type": "PostalAddress", "addressLocality": "New Bern", "addressRegion": "NC", "addressCountry": "US"},
+         "founder": {"@id": BASE + "#founder"}, "availableLanguage": ["English", "Spanish"],
          "knowsAbout": ["Auto repair shop automation", "AI answering", "Declined work follow-up", "Service reminders"]},
         {"@type": "WebPage", "@id": self_url + "#webpage", "url": self_url, "inLanguage": lang,
          "name": t["title"].replace("&amp;", "&"), "about": {"@id": BASE + "#business"}},
@@ -200,7 +230,8 @@ def page(lang):
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": html.unescape(__import__("re").sub("<[^>]+>", "", a))}} for q, a in t["faqs"]]},
     ]}
     if name:
-        person = {"@type": "Person", "name": F["name"], "worksFor": {"@id": BASE + "#business"}}
+        person = {"@type": "Person", "@id": BASE + "#founder", "name": F["name"], "worksFor": {"@id": BASE + "#business"},
+                  "homeLocation": {"@type": "Place", "name": F["city"]}, "knowsLanguage": ["English", "Spanish"]}
         if F["photo"]:
             person["image"] = BASE + F["photo"]
         ld["@graph"].append(person)
@@ -330,6 +361,27 @@ def page(lang):
 {points}
         </ul>
       </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="area">
+    <div class="wrap">
+      <h2>{e(t['area_h2'])}</h2>
+      <p class="section-intro">{e(t['area_text'])}</p>
+      <ul class="town-list">
+{towns}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="guides">
+    <div class="wrap">
+      <h2>{e(t['guides_h2'])}</h2>
+      <p class="section-intro">{e(t['guides_intro'])}</p>
+      <ul class="guide-grid">
+{guides}
+      </ul>
+      <p><a href="{t['guides_dir']}">{e(t['guides_all'])}</a></p>
     </div>
   </section>
 
