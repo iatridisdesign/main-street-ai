@@ -21,3 +21,31 @@
     });
   });
 })();
+
+/* Call-request form: posts to a form service when one is set, otherwise opens an email with the answers. */
+(function () {
+  var form = document.querySelector("[data-call-form]");
+  if (!form) return;
+  var status = form.querySelector(".form-status");
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    if (form.elements._gotcha && form.elements._gotcha.value) return;
+    var data = new FormData(form);
+    var endpoint = form.getAttribute("data-endpoint");
+    if (endpoint) {
+      fetch(endpoint, { method: "POST", body: data, headers: { Accept: "application/json" } })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); form.reset(); status.textContent = form.getAttribute("data-sent"); })
+        .catch(function () { status.textContent = form.getAttribute("data-error"); });
+      return;
+    }
+    var lines = [];
+    form.querySelectorAll("label").forEach(function (l) {
+      var f = l.querySelector("input, select, textarea");
+      if (f && f.value) lines.push(l.firstChild.textContent.trim() + ": " + f.value);
+    });
+    status.textContent = form.getAttribute("data-mail-note");
+    location.href = "mailto:" + form.getAttribute("data-email") +
+      "?subject=" + encodeURIComponent(form.getAttribute("data-subject") + " – " + (data.get("shop") || "")) +
+      "&body=" + encodeURIComponent(lines.join("\n"));
+  });
+})();

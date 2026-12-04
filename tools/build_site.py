@@ -12,6 +12,27 @@ from urllib.parse import quote
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://dudeitsjustai.com/"
 EMAIL = "caiatrid@gmail.com"
+# Where the call-request form sends its answers. None = the form opens the visitor's email app with the
+# answers filled in, addressed to EMAIL. Set it to a form service's endpoint (e.g. a Formspree URL) to
+# have requests land in your inbox without the visitor's email app.
+FORM_ENDPOINT = None
+
+FORM = {
+ "en": {"name": "Your name", "shop": "Shop name", "phone": "Best phone number", "town": "Town",
+        "when": "Best time to call", "when_opts": ["Morning", "Midday", "Afternoon", "Any time"],
+        "lang": "Language", "lang_opts": ["English", "Español"],
+        "msg": "What eats most of your day? (optional)", "submit": "Request a call",
+        "privacy": "I'll only use this to call you about your shop.",
+        "sent": "Thanks! I'll call you soon.", "error": "That didn't go through. Please email me instead.",
+        "mail_note": "Your email app will open with your request filled in. Just press send."},
+ "es": {"name": "Su nombre", "shop": "Nombre del taller", "phone": "Mejor número de teléfono", "town": "Pueblo o ciudad",
+        "when": "Mejor hora para llamarle", "when_opts": ["En la mañana", "Al mediodía", "En la tarde", "A cualquier hora"],
+        "lang": "Idioma", "lang_opts": ["Español", "English"],
+        "msg": "¿Qué es lo que más tiempo le quita? (opcional)", "submit": "Pedir una llamada",
+        "privacy": "Solo uso estos datos para llamarle sobre su taller.",
+        "sent": "¡Gracias! Le llamo pronto.", "error": "No se pudo enviar. Por favor escríbame por correo.",
+        "mail_note": "Se va a abrir su correo con su solicitud lista. Solo presione enviar."},
+}
 
 # ---------------------------------------------------------------- about you
 # Fill these in. Anything left as None shows a dashed placeholder box, so don't publish until they're set.
@@ -26,12 +47,12 @@ FOUNDER = {
         "en": [
             "I'm from North Carolina. After the 2008 financial crisis, my dad was changing brakes, and my brother and I were his marketing team: we told our school friends and their parents, and the work came in by word of mouth. That's where I first saw what a small shop is up against, and how much one more customer matters.",
             "Since then I've worked in the software industry and lived in Argentina, Uruguay and Mexico. Along the way I picked up people skills, Spanish, and a habit of asking questions until I understand the real problem, not just the first one you mention.",
-            "Now I'm bringing that home. I'll go out of my way to give you great service and find a fix for every problem, so you can focus on the cars.",
+            "Now I'm putting all of that to work for shops back home in North Carolina. I'll go out of my way to give you great service and find a fix for every problem, so you can focus on the cars.",
         ],
         "es": [
             "Soy de Carolina del Norte. Después de la crisis financiera de 2008, mi papá cambiaba frenos, y mi hermano y yo éramos su equipo de publicidad: les contábamos a nuestros amigos de la escuela y a sus papás, y el trabajo llegaba de boca en boca. Ahí vi por primera vez lo difícil que es sacar adelante un taller pequeño, y lo mucho que vale un cliente más.",
             "Después trabajé en la industria del software y viví en Argentina, Uruguay y México. En el camino aprendí a tratar con la gente, aprendí español y me quedó la costumbre de preguntar hasta entender el problema de fondo, no solo el primero que usted menciona.",
-            "Ahora traigo todo eso a casa. Voy a hacer lo necesario para darle un gran servicio y encontrar solución a cada problema, para que usted se enfoque en los carros.",
+            "Ahora pongo todo eso al servicio de los talleres de mi tierra, Carolina del Norte. Voy a hacer lo necesario para darle un gran servicio y encontrar solución a cada problema, para que usted se enfoque en los carros.",
         ],
     },
 }
@@ -49,11 +70,11 @@ T = {
   "desc": "From New Bern, I help independent auto repair shops across eastern North Carolina use AI for calls, follow-ups, reminders, reviews and paperwork, in English and Spanish.",
   "og_title": "AI and automation for North Carolina auto repair shops, set up by someone who learns your shop first",
   "nav": [("#services", "What I set up"), ("#about", "About me"), ("#pricing", "Pricing"), ("guides/", "Guides")],
-  "nav_cta": "Book a shop visit", "menu": "Menu",
+  "nav_cta": "Book a call", "menu": "Menu",
   "eyebrow": "AI and automation for auto repair shops in eastern North Carolina",
   "h1": "More time on cars. Less time on the phone and paperwork.",
-  "lead": "I'm based in New Bern and I help independent shops across eastern North Carolina put AI and simple automation to work on the jobs that eat your day: status calls, declined-work follow-up, reminders, reviews and back-office busywork. In English and Spanish. And I start by spending time in your shop, not by selling you software.",
-  "cta1": "Book a free shop visit", "cta2": "See what I set up",
+  "lead": "I help independent shops across eastern North Carolina put AI and simple automation to work on the jobs that eat your day: status calls, declined-work follow-up, reminders, reviews and back-office busywork. In English and Spanish. And I start by listening, not by selling you software.",
+  "cta1": "Book a free call", "cta2": "See what I set up",
   "card_hi": "Hi, I'm {name}.", "card_hi_none": "Hi, I'm [your name].",
   "card_line": "I set it up, I watch it every week, and I answer my phone.",
   "pains_h2": "Sound familiar?",
@@ -76,38 +97,38 @@ T = {
   "services_note": "Everything works in English and Spanish. Every call starts by saying it's an AI assistant, and customers can always ask for a person.",
   "how_h2": "How it works",
   "how": [
-    ("I spend a day in your shop", "Free. I watch how calls, estimates and pickups really work, and I listen to what drives you crazy."),
+    ("We talk for 30 minutes", "Free. You tell me how calls, estimates and pickups really work in your shop, and what drives you crazy. If it helps, you show me your screens on a video call."),
     ("We pick the 3 biggest fixes", "You get a short, plain-English plan: what to fix first, what it costs, and what it should save. Yours to keep."),
     ("I set it up and keep it running", "Nothing goes live until you've seen it. Then I watch it every week and send you a short report."),
   ],
   "about_h2": "Who's behind this",
-  "about_honest": "I'm not a mechanic, and I won't pretend to be. What I know is phones, follow-up and making software actually work for the people using it. That's why I start in your shop: I learn how you work before I touch anything.",
-  "about_points": ["From North Carolina, based in New Bern", "I answer my phone", "Hablo español", "Month-to-month, no long contracts", "Nothing goes live without your OK"],
+  "about_honest": "I'm not a mechanic, and I won't pretend to be. What I know is phones, follow-up and making software actually work for the people using it. That's why I start by listening: I learn how your shop works before I touch anything.",
+  "about_points": ["From New Bern, North Carolina", "I answer my phone", "Hablo español", "Month-to-month, no long contracts", "Nothing goes live without your OK"],
   "ph_photo": "Your photo", "ph_name": "Your name", "ph_city": "Your city", "ph_bio": "Your story: 2 to 4 short sentences about you, your background and why you do this.",
-  "based_in": "Based in {city}",
+  "based_in": "From {city}",
   "area_h2": "Shops I work with",
-  "area_text": "I'm based in New Bern and drive to independent shops across eastern North Carolina, mostly in smaller towns outside the Raleigh area. Somewhere else in the state? Ask. If it's too far for a day visit, we start on a video call.",
+  "area_text": "I work with independent shops across eastern North Carolina, mostly in smaller towns outside the Raleigh area. Everything happens by phone, video call and text, so it doesn't matter how far out your shop is. Somewhere else in the state? Ask.",
   "guides_h2": "Free guides for shop owners", "guides_intro": "Useful whether or not you ever hire me.", "guides_all": "All guides →", "guides_dir": "guides/",
   "pricing_h2": "Simple pricing",
   "prices": [
-    ("Shop visit", "Free", "A day in your shop and a written plan. Yours to keep, even if you don't hire me."),
+    ("First call", "Free", "A 30-minute call and a written plan. Yours to keep, even if you don't hire me."),
     ("Setup", "From $497", "One-time, depending on what we fix. Founding shops: <strong>$297</strong>."),
     ("Monthly", "From $297", "I keep it running, fix what breaks and send a weekly report. Month-to-month."),
   ],
   "guarantee": "If what I set up doesn't pay for itself in the first 30 days, you don't pay the monthly fee.",
   "faq_h2": "Questions shop owners ask",
   "faqs": [
-    ("Are you a mechanic?", "No, and I won't pretend to be. I know phones, follow-up and software. That's why I spend a day in your shop first, and nothing goes live until you've seen it and said yes."),
-    ("Where do you work?", "I'm based in New Bern and work with shops in towns across eastern North Carolina, like Havelock, Jacksonville, Kinston, Greenville, Goldsboro, Morehead City and Wilmington. Somewhere else in North Carolina? Ask. If it's too far for a day visit, we start on a video call."),
+    ("Are you a mechanic?", "No, and I won't pretend to be. I know phones, follow-up and software. That's why I start by learning how your shop works, and nothing goes live until you've seen it and said yes."),
+    ("Where do you work?", "With shops across eastern North Carolina, in towns like New Bern, Havelock, Jacksonville, Kinston, Greenville, Goldsboro, Morehead City and Wilmington. We work by phone, video call and text, so you don't have to block out a day or have anyone come by. Somewhere else in North Carolina? Ask."),
     ("Do I need to buy new software?", "Usually not. I start with what you already pay for, like Tekmetric, Shopmonkey or Mitchell 1, and set up the parts you haven't had time to. I only add a tool when there's no way around it, and I'll tell you what it costs first."),
     ("Will my customers know they're talking to AI?", "Yes. Every call starts by saying it's an AI assistant and that the call may be recorded. Anyone who wants a person can ask, and the call goes to your advisor or becomes a message."),
     ("Does it work in Spanish?", "Yes. It answers and texts in English or Spanish, whichever the customer speaks. And you can talk to me in either one."),
     ("What if I only want one thing?", "That's fine. Plenty of shops start with just declined-work follow-up or status texts, see it work, and add more later."),
     ("What about my customers' information?", "I use established platforms with clear privacy terms, only collect what's needed, and never take card numbers over the phone. Read the <a href=\"{up}privacy/\">privacy policy</a>."),
   ],
-  "contact_h2": "Book a free shop visit",
-  "contact_text": "Tell me your shop's name and a good time. I'll come by, or we can start with a quick video call. No pressure, and the plan is yours either way.",
-  "contact_btn": "Email me", "subject": "Shop visit", "call": "Call", "text_wa": "WhatsApp", "or_email": "Or email",
+  "contact_h2": "Book a free call",
+  "contact_text": "Leave your name and number and I'll call you back, usually within one business day. 30 minutes, no pressure, and the plan is yours either way.",
+  "contact_btn": "Email me", "subject": "Call request", "call": "Call", "text_wa": "WhatsApp", "or_email": "Or email",
   "footer_tag": "AI and automation for auto repair shops in eastern North Carolina, in English and Spanish.",
   "privacy": ("privacy/", "Privacy"), "terms": ("terms/", "Terms"),
 },
@@ -117,11 +138,11 @@ T = {
   "desc": "Desde New Bern, ayudo a talleres mecánicos del este de Carolina del Norte a usar IA en llamadas, seguimientos, recordatorios, reseñas y papeleo, en inglés y español.",
   "og_title": "IA y automatización para talleres mecánicos en Carolina del Norte, de alguien que primero conoce su taller",
   "nav": [("#services", "Lo que instalo"), ("#about", "Quién soy"), ("#pricing", "Precios"), ("guias/", "Guías")],
-  "nav_cta": "Pida una visita", "menu": "Menú",
+  "nav_cta": "Agende una llamada", "menu": "Menú",
   "eyebrow": "IA y automatización para talleres mecánicos en el este de Carolina del Norte",
   "h1": "Más tiempo en los carros. Menos tiempo en el teléfono y el papeleo.",
-  "lead": "Vivo en New Bern y ayudo a talleres independientes del este de Carolina del Norte a poner la IA y la automatización a trabajar en lo que le come el día: llamadas de “¿ya está mi carro?”, seguimiento a trabajos no aprobados, recordatorios, reseñas y papeleo. En inglés y en español. Y empiezo pasando tiempo en su taller, no vendiéndole un programa.",
-  "cta1": "Pida una visita gratis", "cta2": "Vea lo que instalo",
+  "lead": "Ayudo a talleres independientes del este de Carolina del Norte a poner la IA y la automatización a trabajar en lo que le come el día: llamadas de “¿ya está mi carro?”, seguimiento a trabajos no aprobados, recordatorios, reseñas y papeleo. En inglés y en español. Y empiezo escuchándolo, no vendiéndole un programa.",
+  "cta1": "Agende una llamada gratis", "cta2": "Vea lo que instalo",
   "card_hi": "Hola, soy {name}.", "card_hi_none": "Hola, soy [su nombre].",
   "card_line": "Yo lo instalo, lo reviso cada semana y contesto mi teléfono.",
   "pains_h2": "¿Le suena conocido?",
@@ -144,38 +165,38 @@ T = {
   "services_note": "Todo funciona en inglés y en español. Cada llamada empieza diciendo que es un asistente con IA, y el cliente siempre puede pedir hablar con una persona.",
   "how_h2": "Cómo funciona",
   "how": [
-    ("Paso un día en su taller", "Gratis. Veo cómo funcionan de verdad las llamadas, los estimados y las entregas, y escucho lo que más le desespera."),
+    ("Platicamos 30 minutos", "Gratis. Usted me cuenta cómo funcionan de verdad las llamadas, los estimados y las entregas en su taller, y lo que más le desespera. Si ayuda, me muestra sus pantallas en una videollamada."),
     ("Escogemos los 3 arreglos más importantes", "Recibe un plan corto y claro: qué arreglar primero, cuánto cuesta y cuánto le debe ahorrar. El plan es suyo."),
     ("Lo instalo y lo mantengo funcionando", "No se activa nada hasta que usted lo vea. Luego lo reviso cada semana y le mando un reporte corto."),
   ],
   "about_h2": "Quién está detrás de esto",
-  "about_honest": "No soy mecánico y no voy a fingir que lo soy. Lo que sé es de teléfonos, seguimiento y hacer que los programas de verdad le sirvan a quien los usa. Por eso empiezo en su taller: aprendo cómo trabaja usted antes de tocar algo.",
-  "about_points": ["De Carolina del Norte, vivo en New Bern", "Contesto mi teléfono", "I speak English too", "Mes a mes, sin contratos largos", "No se activa nada sin su aprobación"],
+  "about_honest": "No soy mecánico y no voy a fingir que lo soy. Lo que sé es de teléfonos, seguimiento y hacer que los programas de verdad le sirvan a quien los usa. Por eso empiezo escuchando: aprendo cómo funciona su taller antes de tocar algo.",
+  "about_points": ["De New Bern, Carolina del Norte", "Contesto mi teléfono", "I speak English too", "Mes a mes, sin contratos largos", "No se activa nada sin su aprobación"],
   "ph_photo": "Su foto", "ph_name": "Su nombre", "ph_city": "Su ciudad", "ph_bio": "Su historia: 2 a 4 frases cortas sobre usted, su experiencia y por qué hace esto.",
-  "based_in": "Desde {city}",
+  "based_in": "De {city}",
   "area_h2": "Dónde trabajo",
-  "area_text": "Vivo en New Bern y visito talleres independientes en todo el este de Carolina del Norte, sobre todo en pueblos fuera del área de Raleigh. ¿Está en otra parte del estado? Pregúnteme. Si queda muy lejos para una visita de un día, empezamos con una videollamada.",
+  "area_text": "Trabajo con talleres independientes en todo el este de Carolina del Norte, sobre todo en pueblos fuera del área de Raleigh. Todo se hace por teléfono, videollamada y texto, así que no importa qué tan lejos esté su taller. ¿Está en otra parte del estado? Pregúnteme.",
   "guides_h2": "Guías gratis para dueños de talleres", "guides_intro": "Le sirven me contrate o no.", "guides_all": "Todas las guías →", "guides_dir": "guias/",
   "pricing_h2": "Precios sencillos",
   "prices": [
-    ("Visita al taller", "Gratis", "Un día en su taller y un plan por escrito. Es suyo, aunque no me contrate."),
+    ("Primera llamada", "Gratis", "Una llamada de 30 minutos y un plan por escrito. Es suyo, aunque no me contrate."),
     ("Instalación", "Desde $497", "Un solo pago, según lo que arreglemos. Talleres fundadores: <strong>$297</strong>."),
     ("Mensualidad", "Desde $297", "Lo mantengo funcionando, arreglo lo que falle y le mando un reporte semanal. Mes a mes."),
   ],
   "guarantee": "Si lo que instalo no se paga solo en los primeros 30 días, no paga la mensualidad.",
   "faq_h2": "Preguntas de dueños de talleres",
   "faqs": [
-    ("¿Usted es mecánico?", "No, y no voy a fingir que lo soy. Sé de teléfonos, seguimiento y sistemas. Por eso primero paso un día en su taller, y no se activa nada hasta que usted lo vea y diga que sí."),
-    ("¿Dónde trabaja?", "Vivo en New Bern y trabajo con talleres en pueblos del este de Carolina del Norte, como Havelock, Jacksonville, Kinston, Greenville, Goldsboro, Morehead City y Wilmington. ¿Está en otra parte de Carolina del Norte? Pregúnteme. Si queda muy lejos para una visita de un día, empezamos con una videollamada."),
+    ("¿Usted es mecánico?", "No, y no voy a fingir que lo soy. Sé de teléfonos, seguimiento y sistemas. Por eso primero aprendo cómo funciona su taller, y no se activa nada hasta que usted lo vea y diga que sí."),
+    ("¿Dónde trabaja?", "Con talleres de todo el este de Carolina del Norte, en pueblos como New Bern, Havelock, Jacksonville, Kinston, Greenville, Goldsboro, Morehead City y Wilmington. Trabajamos por teléfono, videollamada y texto, así que no tiene que apartar un día ni recibir a nadie en el taller. ¿Está en otra parte de Carolina del Norte? Pregúnteme."),
     ("¿Tengo que comprar un programa nuevo?", "Normalmente no. Empiezo con lo que ya paga, como Tekmetric, Shopmonkey o Mitchell 1, y configuro lo que no ha tenido tiempo de configurar. Solo agrego una herramienta si no hay otra forma, y le digo antes cuánto cuesta."),
     ("¿Mis clientes van a saber que hablan con una IA?", "Sí. Cada llamada empieza diciendo que es un asistente con IA y que la llamada puede ser grabada. Quien quiera hablar con una persona puede pedirlo, y la llamada pasa a su asesor o queda como mensaje."),
     ("¿Funciona en español?", "Sí. Contesta y manda textos en inglés o en español, según el idioma del cliente. Y conmigo puede hablar en cualquiera de los dos."),
     ("¿Y si solo quiero una cosa?", "Está bien. Muchos talleres empiezan solo con el seguimiento a trabajos no aprobados o con los textos de avance, ven que funciona y luego agregan más."),
     ("¿Qué pasa con la información de mis clientes?", "Uso plataformas establecidas con políticas de privacidad claras, solo pido lo necesario y nunca tomo números de tarjeta por teléfono. Lea la <a href=\"privacidad/\">política de privacidad</a>."),
   ],
-  "contact_h2": "Pida una visita gratis a su taller",
-  "contact_text": "Dígame el nombre de su taller y una buena hora. Paso a verlo, o empezamos con una videollamada corta. Sin presión, y el plan es suyo de todas formas.",
-  "contact_btn": "Escríbame", "subject": "Visita al taller", "call": "Llamar", "text_wa": "WhatsApp", "or_email": "O escriba a",
+  "contact_h2": "Agende una llamada gratis",
+  "contact_text": "Déjeme su nombre y su número y yo le llamo, normalmente en un día hábil. 30 minutos, sin presión, y el plan es suyo de todas formas.",
+  "contact_btn": "Escríbame", "subject": "Solicitud de llamada", "call": "Llamar", "text_wa": "WhatsApp", "or_email": "O escriba a",
   "footer_tag": "IA y automatización para talleres mecánicos en el este de Carolina del Norte, en inglés y en español.",
   "privacy": ("privacidad/", "Privacidad"), "terms": ("terminos/", "Términos"),
 },
@@ -198,6 +219,7 @@ def page(lang):
                  else f'<p class="founder-city">{ph(t["ph_city"])}</p>')
     bio = ("\n        ".join(f'<p>{e(x)}</p>' for x in F["bio"][lang]) if F["bio"][lang] else f'<p>{ph(t["ph_bio"], "placeholder placeholder-block")}</p>')
 
+    fm = FORM[lang]
     contact_btns = []
     if F["phone"]:
         tel = "".join(ch for ch in F["phone"] if ch.isdigit() or ch == "+")
@@ -406,10 +428,25 @@ def page(lang):
     <div class="wrap narrow center">
       <h2>{e(t['contact_h2'])}</h2>
       <p class="section-intro">{e(t['contact_text'])}</p>
+      <form class="call-form" data-call-form{f' data-endpoint="{e(FORM_ENDPOINT)}"' if FORM_ENDPOINT else ''} data-email="{EMAIL}" data-subject="{e(t['subject'])}" data-sent="{e(fm['sent'])}" data-error="{e(fm['error'])}" data-mail-note="{e(fm['mail_note'])}"{f' action="{e(FORM_ENDPOINT)}" method="POST"' if FORM_ENDPOINT else ''}>
+        <div class="form-grid">
+          <label>{e(fm['name'])}<input type="text" name="name" autocomplete="name" required></label>
+          <label>{e(fm['shop'])}<input type="text" name="shop" autocomplete="organization" required></label>
+          <label>{e(fm['phone'])}<input type="tel" name="phone" autocomplete="tel" inputmode="tel" required></label>
+          <label>{e(fm['town'])}<input type="text" name="town" autocomplete="address-level2"></label>
+          <label>{e(fm['when'])}<select name="best_time">{''.join(f'<option>{e(o)}</option>' for o in fm['when_opts'])}</select></label>
+          <label>{e(fm['lang'])}<select name="language">{''.join(f'<option>{e(o)}</option>' for o in fm['lang_opts'])}</select></label>
+          <label class="form-wide">{e(fm['msg'])}<textarea name="message" rows="3"></textarea></label>
+        </div>
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+        <button type="submit" class="btn btn-light btn-large">{e(fm['submit'])}</button>
+        <p class="form-fine">{e(fm['privacy'])}</p>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
       <div class="contact-buttons">
-        {chr(10).join(contact_btns)}
+        {chr(10).join(contact_btns[:-1])}
       </div>
-      <p class="cta-sub">{t['or_email']} <a href="mailto:{EMAIL}">{EMAIL}</a></p>
+      <p class="cta-sub">{t['or_email']} <a href="mailto:{EMAIL}?subject={quote(t['subject'])}">{EMAIL}</a></p>
     </div>
   </section>
 

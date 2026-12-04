@@ -17,24 +17,24 @@ e = html.escape
 DIR = {"en": "guides", "es": "es/guias"}
 
 UI = {
- "en": {"home": "Home", "guides": "Guides", "menu": "Menu", "cta_nav": "Book a shop visit",
+ "en": {"home": "Home", "guides": "Guides", "menu": "Menu", "cta_nav": "Book a call",
         "index_title": "Free guides for auto repair shop owners",
-        "index_desc": "Plain-English guides for independent auto repair shops: declined-work follow-up, AI phone answering and Google reviews. Written in New Bern, NC.",
+        "index_desc": "Plain-English guides for independent auto repair shops: declined-work follow-up, AI phone answering and Google reviews.",
         "index_lead": "Practical, no-jargon guides for independent shops. Take what's useful, whether or not you ever hire me.",
         "by": "By", "updated": "Updated", "read": "Read the guide →",
-        "author_line": "I'm based in New Bern, North Carolina, and I help independent auto repair shops across eastern NC use AI and simple automation, in English and Spanish.",
+        "author_line": "I'm from New Bern, North Carolina, and I help independent auto repair shops across eastern NC use AI and simple automation, in English and Spanish.",
         "about_link": "More about me", "cta_h": "Want help setting this up?",
-        "cta_p": "I'll spend a day in your shop for free and give you a written plan. Yours to keep, even if you don't hire me.",
-        "cta_btn": "Book a free shop visit", "more": "More guides", "footer": "AI and automation for auto repair shops in eastern North Carolina."},
- "es": {"home": "Inicio", "guides": "Guías", "menu": "Menú", "cta_nav": "Pida una visita",
+        "cta_p": "Book a free 30-minute call and I'll give you a written plan. Yours to keep, even if you don't hire me.",
+        "cta_btn": "Book a free call", "more": "More guides", "footer": "AI and automation for auto repair shops in eastern North Carolina."},
+ "es": {"home": "Inicio", "guides": "Guías", "menu": "Menú", "cta_nav": "Agende una llamada",
         "index_title": "Guías gratis para dueños de talleres mecánicos",
-        "index_desc": "Guías claras para talleres mecánicos independientes: seguimiento a reparaciones rechazadas, contestador con IA y reseñas de Google. Escritas en New Bern, Carolina del Norte.",
+        "index_desc": "Guías claras para talleres mecánicos independientes: seguimiento a reparaciones rechazadas, contestador con IA y reseñas de Google.",
         "index_lead": "Guías prácticas y sin tecnicismos para talleres independientes. Tome lo que le sirva, me contrate o no.",
         "by": "Por", "updated": "Actualizado", "read": "Leer la guía →",
-        "author_line": "Vivo en New Bern, Carolina del Norte, y ayudo a talleres mecánicos independientes del este de Carolina del Norte a usar IA y automatización sencilla, en inglés y en español.",
+        "author_line": "Soy de New Bern, Carolina del Norte, y ayudo a talleres mecánicos independientes del este de Carolina del Norte a usar IA y automatización sencilla, en inglés y en español.",
         "about_link": "Más sobre mí", "cta_h": "¿Quiere ayuda para hacerlo?",
-        "cta_p": "Paso un día en su taller gratis y le dejo un plan por escrito. Es suyo, aunque no me contrate.",
-        "cta_btn": "Pida una visita gratis", "more": "Más guías", "footer": "IA y automatización para talleres mecánicos en el este de Carolina del Norte."},
+        "cta_p": "Agende una llamada gratis de 30 minutos y le dejo un plan por escrito. Es suyo, aunque no me contrate.",
+        "cta_btn": "Agende una llamada gratis", "more": "Más guías", "footer": "IA y automatización para talleres mecánicos en el este de Carolina del Norte."},
 }
 
 GUIDES = [
@@ -378,7 +378,7 @@ def guide_page(g, lang):
   <div class="wrap narrow">
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="{home}">{u['home']}</a> <span aria-hidden="true">›</span> <a href="../">{u['guides']}</a></nav>
     <h1>{e(d['title'])}</h1>
-    <p class="byline"><img src="{up}founder.jpg" alt="" width="40" height="40"> <span>{u['by']} <a href="{home}#about">{AUTHOR}</a> · New Bern, NC · {u['updated']} <time datetime="{PUBLISHED}">{PUBLISHED}</time></span></p>
+    <p class="byline"><img src="{up}founder.jpg" alt="" width="40" height="40"> <span>{u['by']} <a href="{home}#about">{AUTHOR}</a> · {u['updated']} <time datetime="{PUBLISHED}">{PUBLISHED}</time></span></p>
 {d['body'].strip()}
 
     <aside class="article-cta">
